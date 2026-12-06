@@ -57500,3 +57500,597 @@ date,model_permaslug,model_id,model_name,provider,requests,input_tokens,output_t
 2026-12-04,bytedance/seedance-2.0-mini-20260811,bytedance/seedance-2.0-mini,ByteDance: Seedance 2.0 Mini,bytedance,21221,0,0,0,,,,,,rankings_day
 2026-12-04,cohere/rerank-4-pro,cohere/rerank-4-pro,Cohere: Rerank 4 Pro,cohere,597764,0,0,0,,,,,,rankings_day
 2026-12-04,bytedance/seedance-2.5-flash-20261115,bytedance/seedance-2.5-flash,ByteDance: Seedance 2.5 Flash,bytedance,10753,0,0,0,,,,,,rankings_day
+2026-12-05,amazon/ergo-1.0-20261201,amazon/ergo-1.0,Amazon Ergo,amazon,10899840,1812057500983,18624752025,1830682253008,1.0,3.0,1812057.5,55874.26,1867931.76,rankings_day
+2026-12-05,z-ai/glm-5.4-20261202,z-ai/glm-5.4,Z.ai: GLM 5.4,z-ai,9315485,713514616051,11999906447,725514522498,1.4,4.4,998920.46,52799.59,1051720.05,rankings_day
+2026-12-05,minimax/minimax-m4-20261203,minimax/minimax-m4,MiniMax: MiniMax M4,minimax,2945589,522028201059,4507009656,526535210715,0.8,3.1,417622.56,13971.73,431594.29,rankings_day
+2026-12-05,scaledown/toolcall-20261201,scaledown/toolcall,ScaleDown: Toolcall (free),scaledown,3250390,379816449369,501215829,380317665198,,,,,,rankings_day
+2026-12-05,qwen/qwen4-35b-a3b-20261203,qwen/qwen4-35b-a3b,Qwen: Qwen4 35B A3B,qwen,5450605,175596656958,4790393376,180387050334,0.06,0.36,10535.8,1724.54,12260.34,rankings_day
+2026-12-05,recursive/flint-v1.1-20261202,recursive/flint-v1.1,Recursive: Flint 1.1 (free),recursive,2392612,101885205877,2968085169,104853291046,,,,,,rankings_day
+2026-12-05,stealth/tinsel-alpha,stealth/tinsel-alpha,Tinsel Alpha,stealth,2466136,98671431851,2044893106,100716324957,0.0,0.0,0.0,0.0,0.0,rankings_day
+2026-12-05,stepfun/step-5-20261130,stepfun/step-5,StepFun: Step 5,stepfun,720506,98010861741,669333855,98680195596,1.0,2.7,98010.86,1807.2,99818.06,rankings_day
+2026-12-05,liquid/d1.3-ultra-20261130,liquid/d1.3-ultra,LiquidAI: d1.3-ultra,liquid,16930311,41954781675,0,41954781675,,,,,,rankings_day
+2026-12-05,deepseek/deepseek-v4.1-flash-20261017,deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,deepseek,1295966614,96215739024831,1180203469012,97395942493843,0.02,0.2,1924314.78,236040.69,2160355.47,rankings_day
+2026-12-05,z-ai/glm-5.3-flash-20260826,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,z-ai,484894802,11987506965209,337207974157,12324714939366,0.15,0.5,1798126.04,168603.99,1966730.03,rankings_day
+2026-12-05,cohere/embed-v4.0,cohere/embed-v4,Cohere: Embed v4,cohere,33598,655836829,0,655836829,,,,,,rankings_day
+2026-12-05,inclusionai/ling-3.2-air-20261125,inclusionai/ling-3.2-air,inclusionAI: Ling 3.2 Air,inclusionai,56358,454638609,148606064,603244673,0.5,1.0,227.32,148.61,375.93,rankings_day
+2026-12-05,black-forest-labs/flux-3-1-image-20261203,black-forest-labs/flux-3-1-image,Black Forest Labs: FLUX 3.1 Image,black-forest-labs,34830,17277805,145415250,162693055,,,,,,rankings_day
+2026-12-05,cohere/embed-multilingual-v3.0-20261203,cohere/embed-multilingual-v3.0,Cohere: Embed Multilingual v3,cohere,7271,56336792,0,56336792,,,,,,rankings_day
+2026-12-05,fish-audio/s3-pro-20261202,fish-audio/s3-pro,Fish Audio: S3 Pro (free),fish-audio,107107,39443919,0,39443919,,,,,,rankings_day
+2026-12-05,qwen/qwen-audio-3.1-tts-flash-20261202,qwen/qwen-audio-3.1-tts-flash,Qwen: Qwen-Audio-3.1-TTS Flash,qwen,203083,2908752,7979277,10888029,,,,,,rankings_day
+2026-12-05,recraft/recraft-v2-20261203,recraft/recraft-v2,Recraft: Recraft V2,recraft,1846,126542,7736275,7862817,,,,,,rankings_day
+2026-12-05,cohere/embed-english-v3.0-20261203,cohere/embed-english-v3.0,Cohere: Embed English v3,cohere,986,1568511,0,1568511,,,,,,rankings_day
+2026-12-05,qwen/qwen-audio-3.1-tts-plus-20261202,qwen/qwen-audio-3.1-tts-plus,Qwen: Qwen-Audio-3.1-TTS Plus,qwen,9569,331088,1140543,1471631,,,,,,rankings_day
+2026-12-05,bytedance-seed/seed-audio-1-5-20261128,bytedance-seed/seed-audio-1-5,ByteDance Seed: Seed Audio 1.5,bytedance-seed,10239,713921,0,713921,,,,,,rankings_day
+2026-12-05,anthropic/claude-4.6-opus-20260205,anthropic/claude-opus-4.6,Anthropic: Claude Opus 4.6,anthropic,2259451,73446436232,1738070326,75184506558,5.0,25.0,367232.18,43451.76,410683.94,rankings_day
+2026-12-05,openai/gpt-5.6-luna-pro-20260709,openai/gpt-5.6-luna-pro,OpenAI: GPT-5.6 Luna Pro,openai,940235,38862500413,1960714626,40823215039,0.2,1.2,7772.5,2352.86,10125.36,rankings_day
+2026-12-05,minimax/minimax-h3-image-highspeed-20261110,minimax/minimax-h3-image-highspeed,MiniMax: MiniMax H3 Image Highspeed,minimax,918,8516392,8543015,17059407,,,,,,rankings_day
+2026-12-05,openai/gpt-6-sol-20260922,openai/gpt-6-sol,OpenAI: GPT-6 Sol,openai,8185733,200490940164,3224876046,203715816210,2.0,10.0,400981.88,32248.76,433230.64,rankings_day
+2026-12-05,minimax/speech-2.8-turbo-20260716,minimax/speech-2.8-turbo,MiniMax: Speech 2.8 Turbo,minimax,1771,34885,0,34885,,,,,,rankings_day
+2026-12-05,thinkingmachines/inkling-small-20260730,thinkingmachines/inkling-small,Thinking Machines: Inkling Small,thinkingmachines,301952,3413390315,171321982,3584712297,0.45,1.2,1536.03,205.59,1741.62,rankings_day
+2026-12-05,mistralai/mistral-small-2603,mistralai/mistral-small-2603,Mistral: Mistral Small 4,mistralai,4637278,15432060866,1010348894,16442409760,0.15,0.6,2314.81,606.21,2921.02,rankings_day
+2026-12-05,kt/midm-k-3.0-pro,kt/midm-k-3.0-pro,KT: Mi:dm K 3.0 Pro,kt,561996,3555886119,311725695,3867611814,0.2,0.8,711.18,249.38,960.56,rankings_day
+2026-12-05,minimax/minimax-h3-image-20261110,minimax/minimax-h3-image,MiniMax: MiniMax H3 Image,minimax,4185,32239702,46465756,78705458,,,,,,rankings_day
+2026-12-05,upstage/solar-mini-4-5-20261125,upstage/solar-mini-4-5,Upstage: Solar Mini 4.5,upstage,17824925,760003495638,18777412382,778780908020,0.01,0.04,7600.03,751.1,8351.13,rankings_day
+2026-12-05,recraft/recraft-v4.1-flash-v2-20261113,recraft/recraft-v4.1-flash-v2,Recraft: Recraft V4.1 Flash V2,recraft,530020,102557800,2214019200,2316577000,,,,,,rankings_day
+2026-12-05,anthropic/claude-fable-5.1-20260831,anthropic/claude-fable-5.1,Anthropic: Claude Fable 5.1,anthropic,1177708,84471558593,1383463726,85855022319,10.0,50.0,844715.59,69173.19,913888.78,rankings_day
+2026-12-05,cloudflare/clairic-20261029,cloudflare/clairic,Cloudflare: Clairic,cloudflare,991896,6046080318,28425594,6074505912,,,,,,rankings_day
+2026-12-05,mistralai/mistral-medium-3.5-20260430,mistralai/mistral-medium-3-5,Mistral: Mistral Medium 3.5,mistralai,796815,8154819939,353826274,8508646213,1.5,7.5,12232.23,2653.7,14885.93,rankings_day
+2026-12-05,antdigital/lingdt-decision-fast-1.0-20261126,antdigital/lingdt-decision-fast-1.0,Ant Digital: LingDT Decision Fast 1.0 (free),antdigital,145185,375818237,0,375818237,,,,,,rankings_day
+2026-12-05,tngtech/deepseek-r1t2-chimera,tngtech/deepseek-r1t2-chimera,TNG: DeepSeek R1T2 Chimera,tngtech,30921,181189778,19527514,200717292,1.0,2.625,181.19,51.26,232.45,rankings_day
+2026-12-05,openai/gpt-6.1-sol-20260929,openai/gpt-6.1-sol,OpenAI: GPT-6.1 Sol,openai,87682069,2037293158974,29287709321,2066580868295,2.0,10.0,4074586.32,292877.09,4367463.41,rankings_day
+2026-12-05,openai/gpt-4o-2024-05-13,openai/gpt-4o-2024-05-13,OpenAI: GPT-4o (2024-05-13),openai,86137,214113636,8226733,222340369,5.0,15.0,1070.57,123.4,1193.97,rankings_day
+2026-12-05,qwen/qwen-audio-3.0-tts-flash-20260723,qwen/qwen-audio-3.0-tts-flash,Qwen: Qwen-Audio-3.0-TTS Flash,qwen,15701,387966,1213194,1601160,,,,,,rankings_day
+2026-12-05,inference-net/schematron-v2-turbo-20260902,inference-net/schematron-v2-turbo,Inference.net: Schematron V2 Turbo,inference-net,28481,370523259,10798051,381321310,0.03,0.15,11.12,1.62,12.74,rankings_day
+2026-12-05,qwen/qwen3.5-plus-20260420,qwen/qwen3.5-plus-20260420,Qwen: Qwen3.5 Plus 2026-04-20,qwen,143204,2364286601,118011065,2482297666,0.3,1.8,709.29,212.42,921.71,rankings_day
+2026-12-05,fireworks/ember-1-20260923,fireworks/ember-1,Fireworks: Ember-1,fireworks,52297,3217006694,32427055,3249433749,3.0,15.0,9651.02,486.41,10137.43,rankings_day
+2026-12-05,intfloat/e5-base-v2-20251117,intfloat/e5-base-v2,Intfloat: E5-Base-v2,intfloat,10403,15813927,0,15813927,,,,,,rankings_day
+2026-12-05,openai/gpt-5-nano-2025-08-07,openai/gpt-5-nano,OpenAI: GPT-5 Nano,openai,19420604,44687110473,12632350273,57319460746,0.05,0.4,2234.36,5052.94,7287.3,rankings_day
+2026-12-05,qwen/qwen3-coder-30b-a3b-instruct,qwen/qwen3-coder-30b-a3b-instruct,Qwen: Qwen3 Coder 30B A3B Instruct,qwen,2282867,14455065865,879329508,15334395373,0.07,0.28,1011.85,246.21,1258.06,rankings_day
+2026-12-05,qwen/qwen3.8-max-20260902,qwen/qwen3.8-max-0902,Qwen: Qwen3.8 Max (0902),qwen,1564848,59426556656,2801470557,62228027213,2.0,6.0,118853.11,16808.82,135661.93,rankings_day
+2026-12-05,openai/gpt-3.5-turbo-16k,openai/gpt-3.5-turbo-16k,OpenAI: GPT-3.5 Turbo 16k,openai,42337,46461070,16663930,63125000,,,,,,rankings_day
+2026-12-05,reflection/beam-1.0-501b-a23b-20261016,reflection/beam-1.0-501b-a23b,Reflection: Beam 1.0 501B A23B,reflection,1943365,82525642484,2314601804,84840244288,0.3,1.0,24757.69,2314.6,27072.29,rankings_day
+2026-12-05,thinkingmachines/inkling-20260715,thinkingmachines/inkling,Thinking Machines: Inkling,thinkingmachines,612515,19631118489,413688247,20044806736,1.0,4.05,19631.12,1675.44,21306.56,rankings_day
+2026-12-05,motif-technologies/motif-3,motif-technologies/motif-3,Motif Technologies: Motif 3,motif-technologies,461593,3002365955,151157366,3153523321,0.3,1.2,900.71,181.39,1082.1,rankings_day
+2026-12-05,sakana/fugu-ultra-v2-20260911,sakana/fugu-ultra-v2,Sakana: Fugu Ultra v2,sakana,6047,153750029,20729888,174479917,5.0,30.0,768.75,621.9,1390.65,rankings_day
+2026-12-05,minimax/speech-2.8-hd-20260716,minimax/speech-2.8-hd,MiniMax: Speech 2.8 HD,minimax,5971,150119,0,150119,,,,,,rankings_day
+2026-12-05,qwen/qwen3.7-plus-20260602,qwen/qwen3.7-plus,Qwen: Qwen3.7 Plus,qwen,6022335,45696267321,3422170218,49118437539,0.32,1.28,14622.81,4380.38,19003.19,rankings_day
+2026-12-05,openai/gpt-6.1-terra-20261026,openai/gpt-6.1-terra,OpenAI: GPT-6.1 Terra,openai,47866509,1112066969647,12440298166,1124507267813,1.0,5.0,1112066.97,62201.49,1174268.46,rankings_day
+2026-12-05,recraft/recraft-v3-20260413,recraft/recraft-v3,Recraft: Recraft V3,recraft,1511,179261,6320950,6500211,,,,,,rankings_day
+2026-12-05,inclusionai/ling-3.1-flash-20261002,inclusionai/ling-3.1-flash,inclusionAI: Ling 3.1 Flash,inclusionai,1541947,114567695648,9665517856,124233213504,0.3,0.9,34370.31,8698.97,43069.28,rankings_day
+2026-12-05,sourceful/riverflow-v2-pro-20260130,sourceful/riverflow-v2-pro,Sourceful: Riverflow V2 Pro,sourceful,1089,340693,4546575,4887268,,,,,,rankings_day
+2026-12-05,qwen/qwen3-14b-04-28,qwen/qwen3-14b,Qwen: Qwen3 14B,qwen,2894346,4116946622,1635801610,5752748232,0.12,0.24,494.03,392.59,886.62,rankings_day
+2026-12-05,cohere/rerank-5-fast-20261028,cohere/rerank-5-fast,Cohere: Rerank 5 Fast,cohere,646604,15427518382,0,15427518382,,,,,,rankings_day
+2026-12-05,openai/o3-pro-2025-06-10,openai/o3-pro,OpenAI: o3 Pro,openai,3284,6426994,1094015,7521009,20.0,80.0,128.54,87.52,216.06,rankings_day
+2026-12-05,openai/gpt-6.2-astra-20261117,openai/gpt-6.2-astra,OpenAI: GPT-6.2 Astra,openai,11374604,918441711245,6684051712,925125762957,8.0,40.0,7347533.69,267362.07,7614895.76,rankings_day
+2026-12-05,google/gemini-3.5-flash-lite-20260721,google/gemini-3.5-flash-lite,Google: Gemini 3.5 Flash Lite,google,291450756,311504205697,15366271096,326870476793,0.3,2.5,93451.26,38415.68,131866.94,rankings_day
+2026-12-05,recraft/recraft-v4-20260413,recraft/recraft-v4,Recraft: Recraft V4,recraft,2935,484293,12278675,12762968,,,,,,rankings_day
+2026-12-05,amazon/titan-embed-text-v2-20261026,amazon/titan-embed-text-v2,Amazon: Titan Text Embeddings V2,amazon,149632,892484347,0,892484347,,,,,,rankings_day
+2026-12-05,openai/gpt-5.1-codex-mini-20251113,openai/gpt-5.1-codex-mini,OpenAI: GPT-5.1-Codex-Mini,openai,52714,2163318689,36752824,2200071513,0.25,2.0,540.83,73.51,614.34,rankings_day
+2026-12-05,qwen/qwen-2.5-coder-32b-instruct,qwen/qwen-2.5-coder-32b-instruct,Qwen2.5 Coder 32B Instruct,qwen,56663,140151116,11111475,151262591,0.66,1.0,92.5,11.11,103.61,rankings_day
+2026-12-05,google/gemini-3.6-flash-20260721,google/gemini-3.6-flash,Google: Gemini 3.6 Flash,google,52708196,58582021565,6264368615,64846390180,0.75,3.75,43936.52,23491.38,67427.9,rankings_day
+2026-12-05,anthropic/claude-opus-5-20260723,anthropic/claude-opus-5,Anthropic: Claude Opus 5,anthropic,2481470,145080942064,2670163169,147751105233,5.0,25.0,725404.71,66754.08,792158.79,rankings_day
+2026-12-05,x-ai/grok-4.3-20260430,x-ai/grok-4.3,SpaceXSI: Grok 4.3,x-ai,6790111,33622306870,4106537829,37728844699,1.25,2.5,42027.88,10266.34,52294.22,rankings_day
+2026-12-05,cohere/command-a-plus-05-2026,cohere/command-a-plus,Cohere: Command A+,cohere,250089,1789576346,319986622,2109562968,0.3,1.5,536.87,479.98,1016.85,rankings_day
+2026-12-05,openai/gpt-6.2-astra-pro-20261117,openai/gpt-6.2-astra-pro,OpenAI: GPT-6.2 Astra Pro,openai,569021,50076362201,1347511292,51423873493,8.0,40.0,400610.9,53900.45,454511.35,rankings_day
+2026-12-05,google/gemma-2-27b-it,google/gemma-2-27b-it,Google: Gemma 2 27B,google,121276,45358652,10143420,55502072,0.65,0.65,29.48,6.59,36.07,rankings_day
+2026-12-05,bytedance-seed/seed-tts-3-0-20261125,bytedance-seed/seed-tts-3-0,ByteDance Seed: Seed-TTS 3.0,bytedance-seed,77756,1759161,0,1759161,,,,,,rankings_day
+2026-12-05,qwen/qwen-audio-3.0-tts-plus-20260723,qwen/qwen-audio-3.0-tts-plus,Qwen: Qwen-Audio-3.0-TTS Plus,qwen,65123,1851298,3122407,4973705,,,,,,rankings_day
+2026-12-05,anthropic/claude-4.5-sonnet-20250929,anthropic/claude-sonnet-4.5,Anthropic: Claude Sonnet 4.5,anthropic,13236868,101679124740,4553374672,106232499412,3.0,15.0,305037.37,68300.62,373337.99,rankings_day
+2026-12-05,qwen/qwen3.5-122b-a10b-20260224,qwen/qwen3.5-122b-a10b,Qwen: Qwen3.5-122B-A10B,qwen,982797,10440384018,470444973,10910828991,0.26,2.08,2714.5,978.53,3693.03,rankings_day
+2026-12-05,cloudflare/clef-omni-20261009,cloudflare/clef-omni,Cloudflare: Clef Omni,cloudflare,986289,2760085263,0,2760085263,,,,,,rankings_day
+2026-12-05,openai/gpt-oss-120b,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,openai,125409002,377039894079,59089042276,436128936355,0.09,0.36,33933.59,21272.06,55205.65,rankings_day
+2026-12-05,thenlper/gte-base-20251117,thenlper/gte-base,Thenlper: GTE-Base,thenlper,34134,64853620,0,64853620,,,,,,rankings_day
+2026-12-05,moonshotai/kimi-k2.6-20260420,moonshotai/kimi-k2.6,MoonshotAI: Kimi K2.6,moonshotai,7876879,139455808147,6101391340,145557199487,0.95,4.0,132483.02,24405.57,156888.59,rankings_day
+2026-12-05,openai/gpt-6.2-sol-20261117,openai/gpt-6.2-sol,OpenAI: GPT-6.2 Sol,openai,42726521,2312656419841,20851760671,2333508180512,2.0,10.0,4625312.84,208517.61,4833830.45,rankings_day
+2026-12-05,qwen/qwen3.6-27b-20260422,qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,qwen,1850551,20392771689,783345971,21176117660,0.25,2.0,5098.19,1566.69,6664.88,rankings_day
+2026-12-05,recraft/recraft-v4-pro-20260413,recraft/recraft-v4-pro,Recraft: Recraft V4 Pro,recraft,743,99464,3102025,3201489,,,,,,rankings_day
+2026-12-05,sentence-transformers/all-mpnet-base-v2-20251117,sentence-transformers/all-mpnet-base-v2,Sentence Transformers: all-mpnet-base-v2,sentence-transformers,94464,2163027099,0,2163027099,,,,,,rankings_day
+2026-12-05,openai/gpt-6.2-sol-pro-20261117,openai/gpt-6.2-sol-pro,OpenAI: GPT-6.2 Sol Pro,openai,342957,37032868320,593711687,37626580007,2.0,10.0,74065.74,5937.12,80002.86,rankings_day
+2026-12-05,openai/gpt-5.5-pro-20260423,openai/gpt-5.5-pro,OpenAI: GPT-5.5 Pro,openai,40009,98640375,25133919,123774294,30.0,180.0,2959.21,4524.11,7483.32,rankings_day
+2026-12-05,voyageai/voyage-4-large-20260727,mongodb/voyage-4-large,VoyageAI by MongoDB: voyage-4-large,mongodb,4039535,13631384062,0,13631384062,,,,,,rankings_day
+2026-12-05,recraft/recraft-v4.1-pro-vector-20260514,recraft/recraft-v4.1-pro-vector,Recraft: Recraft V4.1 Pro Vector,recraft,1606,319774,7293725,7613499,,,,,,rankings_day
+2026-12-05,google/gemini-2.5-pro-tts,google/gemini-2.5-pro-tts,Google: Gemini 2.5 Pro TTS,google,24277,2455052,7581791,10036843,,,,,,rankings_day
+2026-12-05,nvidia/nemotron-3-ultra-550b-a55b-20260604,nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,nvidia,55722272,4641751830890,41855817041,4683607647931,0.5,2.15,2320875.92,89990.01,2410865.93,rankings_day
+2026-12-05,openai/gpt-5.6-luna-20260709,openai/gpt-5.6-luna,OpenAI: GPT-5.6 Luna,openai,124301633,1836302255390,32686729119,1868988984509,0.2,1.2,367260.45,39224.07,406484.52,rankings_day
+2026-12-05,anthropic/claude-fable-5.2-20261109,anthropic/claude-fable-5.2,Anthropic: Claude Fable 5.2,anthropic,7720869,1396258974640,13643414221,1409902388861,8.0,40.0,11170071.8,545736.57,11715808.37,rankings_day
+2026-12-05,sourceful/riverflow-v2.5-fast-20260605,sourceful/riverflow-v2.5-fast,Sourceful: Riverflow V2.5 Fast,sourceful,3388,694030,14144900,14838930,,,,,,rankings_day
+2026-12-05,openai/gpt-4.1-mini-2025-04-14,openai/gpt-4.1-mini,OpenAI: GPT-4.1 Mini,openai,41964443,102581905158,6091980114,108673885272,0.4,1.6,41032.76,9747.17,50779.93,rankings_day
+2026-12-05,nvidia/nemotron-3.5-super-vl-20261015,nvidia/nemotron-3.5-super-vl,NVIDIA: Nemotron 3.5 Super VL,nvidia,36021687,3014249334076,52219700234,3066469034310,0.15,0.47,452137.4,24543.26,476680.66,rankings_day
+2026-12-05,xiaomi/mimo-v2.6-flash-mopd-20260927,xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,xiaomi,234726,8389242520,425025941,8814268461,0.25,0.5,2097.31,212.51,2309.82,rankings_day
+2026-12-05,recraft/recraft-v4.1-flash-20260923,recraft/recraft-v4.1-flash,Recraft: Recraft V4.1 Flash,recraft,54171,12508514,226431125,238939639,,,,,,rankings_day
+2026-12-05,perceptron/perceptron-mk1-20260512,perceptron/perceptron-mk1,Perceptron: Perceptron Mk1,perceptron,99857,63106200,6472181,69578381,0.15,1.5,9.47,9.71,19.18,rankings_day
+2026-12-05,microsoft/mai-voice-2-flash-20260723,microsoft/mai-voice-2-flash,Microsoft AI: MAI-Voice-2-Flash,microsoft,56939,1340317,0,1340317,,,,,,rankings_day
+2026-12-05,anthropic/claude-haiku-5.5-20261007,anthropic/claude-haiku-5.5,Anthropic: Claude Haiku 5.5,anthropic,311792630,3175987877246,179831027222,3355818904468,0.1,0.5,317598.79,89915.51,407514.3,rankings_day
+2026-12-05,tencent/hy4-preview-20260827,tencent/hy4-preview,Tencent: Hy4 preview,tencent,656218,76553584998,786429121,77340014119,0.7506,2.2509,57461.12,1770.17,59231.29,rankings_day
+2026-12-05,thinkingmachines/inkling-2-small-20261107,thinkingmachines/inkling-2-small,Thinking Machines: Inkling 2 Small,thinkingmachines,14178102,1126559990389,13980539412,1140540529801,0.15,0.5,168984.0,6990.27,175974.27,rankings_day
+2026-12-05,mistralai/mistral-saba-2502,mistralai/mistral-saba,Mistral: Saba,mistralai,86775,64333258,7197740,71530998,,,,,,rankings_day
+2026-12-05,anthropic/claude-opus-5.5-20260921,anthropic/claude-opus-5.5,Anthropic: Claude Opus 5.5,anthropic,70618026,8602781593106,65452217087,8668233810193,4.0,20.0,34411126.37,1309044.34,35720170.71,rankings_day
+2026-12-05,liquid/lfm-3-1.7b-20261106,liquid/lfm-3-1.7b,LiquidAI: LFM3-1.7B,liquid,2824096,70555547818,4156001517,74711549335,0.08,0.2,5644.44,831.2,6475.64,rankings_day
+2026-12-05,qwen/qwen3.8-2.4t-a95b-20260812,qwen/qwen3.8-2.4t-a95b,Qwen: Qwen3.8 2.4T A95B,qwen,898105,32957525783,1432158790,34389684573,2.0,6.0,65915.05,8592.95,74508.0,rankings_day
+2026-12-05,meta/muse-wonder-20261012,meta/muse-wonder,Meta: Muse Wonder,meta,2944390,172925046555,1674296122,174599342677,4.0,20.0,691700.19,33485.92,725186.11,rankings_day
+2026-12-05,moonshotai/kimi-k3.1-pro-20261023,moonshotai/kimi-k3.1-pro,MoonshotAI: Kimi K3.1 Pro,moonshotai,58021238,4801067405316,49947889869,4851015295185,0.253,8.1,1214670.05,404577.91,1619247.96,rankings_day
+2026-12-05,liquid/d1-ultra-20261015,liquid/d1-ultra,LiquidAI: d1-ultra,liquid,94018796,766623450244,0,766623450244,,,,,,rankings_day
+2026-12-05,fish-audio/s2-pro-20260729,fish-audio/s2-pro,Fish Audio: S2 Pro,fish-audio,21772,271711,0,271711,,,,,,rankings_day
+2026-12-05,mistralai/voxtral-mini-tts-3-0-20261020,mistralai/voxtral-mini-tts-3-0,Mistral: Voxtral TTS 3,mistralai,72740,2784983,0,2784983,,,,,,rankings_day
+2026-12-05,openai/gpt-5.1-codex-20251113,openai/gpt-5.1-codex,OpenAI: GPT-5.1-Codex,openai,29534,1058807510,26761200,1085568710,1.25,10.0,1323.51,267.61,1591.12,rankings_day
+2026-12-05,baseten/elephant-1-20261021,baseten/elephant-1,Baseten: Elephant 1,baseten,2822851,7492089654,6410805,7498500459,,,,,,rankings_day
+2026-12-05,openai/gpt-6.1-sol-pro-20260929,openai/gpt-6.1-sol-pro,OpenAI: GPT-6.1 Sol Pro,openai,208818,16061805174,199595656,16261400830,2.0,10.0,32123.61,1995.96,34119.57,rankings_day
+2026-12-05,openai/gpt-6-luna-pro-20260922,openai/gpt-6-luna-pro,OpenAI: GPT-6 Luna Pro,openai,6821965,614755898030,13537075234,628292973264,0.1,0.5,61475.59,6768.54,68244.13,rankings_day
+2026-12-05,openai/gpt-chat-latest-20260505,openai/gpt-chat-latest,OpenAI: GPT Chat Latest,openai,209764,2395503518,58383704,2453887222,5.0,30.0,11977.52,1751.51,13729.03,rankings_day
+2026-12-05,meta/muse-spark-1.3-20260902,meta/muse-spark-1.3,Meta: Muse Spark 1.3,meta,5247780,106762058610,4160922617,110922981227,1.25,4.25,133452.57,17683.92,151136.49,rankings_day
+2026-12-05,google/gemini-3.1-pro-preview-customtools-20260219,google/gemini-3.1-pro-preview-customtools,Google: Gemini 3.1 Pro Preview Custom Tools,google,18219,390678054,25669027,416347081,2.0,12.0,781.36,308.03,1089.39,rankings_day
+2026-12-05,google/gemini-4-neon-20261118,google/gemini-4-neon,Google: Gemini 4 Neon,google,39035473,3930929246848,84484678261,4015413925109,3.0,15.0,11792787.74,1267270.17,13060057.91,rankings_day
+2026-12-05,speechify/simba-3.5-20261111,speechify/simba-3.5,Speechify: Simba 3.5,speechify,92504,2929963,0,2929963,,,,,,rankings_day
+2026-12-05,google/gemini-3.8-flash-lite-tts-20260922,google/gemini-3.8-flash-lite-tts,Google: Gemini 3.8 Flash Lite TTS,google,2698004,105683773,456235503,561919276,,,,,,rankings_day
+2026-12-05,upstage/solar-decide-flash-20261008,upstage/solar-decide-flash,Upstage: Solar Decide Flash,upstage,292860,770736173,436736,771172909,,,,,,rankings_day
+2026-12-05,google/gemini-3-flash-preview-20251217,google/gemini-3-flash-preview,Google: Gemini 3 Flash Preview,google,108412268,665227150397,25207569874,690434720271,0.5,3.0,332613.58,75622.71,408236.29,rankings_day
+2026-12-05,deepgram/flux-tts-20260812,deepgram/flux-tts,Deepgram: Flux TTS,deepgram,3886,114523,0,114523,,,,,,rankings_day
+2026-12-05,openai/gpt-5.4-image-2-20260421,openai/gpt-5.4-image-2,OpenAI: GPT-5.4 Image 2,openai,189906,658865169,675866201,1334731370,8.0,15.0,5270.92,10137.99,15408.91,rankings_day
+2026-12-05,recraft/recraft-v4-styles-pro-vector-20260826,recraft/recraft-v4-styles-pro-vector,Recraft: Recraft V4 Styles Pro Vector,recraft,139,28197,605375,633572,,,,,,rankings_day
+2026-12-05,inclusionai/ling-3.0-flash-vl-20260910,inclusionai/ling-3.0-flash-vl,inclusionAI: Ling 3.0 Flash VL,inclusionai,939474,4297800552,853892313,5151692865,0.06,0.18,257.87,153.7,411.57,rankings_day
+2026-12-05,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral: Ministral 3 3B 2512,mistralai,4457577,8116009679,437658949,8553668628,0.1,0.1,811.6,43.77,855.37,rankings_day
+2026-12-05,microsoft/mai-image-2.7-flash-20261117,microsoft/mai-image-2.7-flash,Microsoft AI: MAI-Image-2.7 Flash,microsoft,119743,164121025,131717396,295838421,,,,,,rankings_day
+2026-12-05,nvidia/nemotron-3.5-lightning-20260807,nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,nvidia,13086831,455815391605,16503508172,472318899777,0.06,0.16,27348.92,2640.56,29989.48,rankings_day
+2026-12-05,openai/o3-2025-04-16,openai/o3,OpenAI: o3,openai,150007,658720130,97865879,756586009,2.0,8.0,1317.44,782.93,2100.37,rankings_day
+2026-12-05,x-ai/grok-4.7-20260916,x-ai/grok-4.7,SpaceXSI: Grok 4.7,x-ai,5936613,284235052658,9674372789,293909425447,2.0,6.0,568470.11,58046.24,626516.35,rankings_day
+2026-12-05,openai/gpt-image-2.5-flare-20260908,openai/gpt-image-2.5-flare,OpenAI: GPT Image 2.5 Flare,openai,1041796,1278170078,647240368,1925410446,,,,,,rankings_day
+2026-12-05,amazon/titan-embed-text-v1-20261026,amazon/titan-embed-text-v1,Amazon: Titan Embeddings G1 - Text,amazon,9181,5493253,0,5493253,,,,,,rankings_day
+2026-12-05,togethercomputer/tev1-4b-experimental-20260923,togethercomputer/tev1-4b-experimental,Together: Tev1 4B Experimental,togethercomputer,226114,446099213,711492,446810705,,,,,,rankings_day
+2026-12-05,qwen/qwen2.5-vl-72b-instruct,qwen/qwen2.5-vl-72b-instruct,Qwen: Qwen2.5 VL 72B Instruct,qwen,863566,1829625939,88595212,1918221151,0.8,1.0,1463.7,88.6,1552.3,rankings_day
+2026-12-05,mistralai/mistral-large-4-0-20261006,mistralai/mistral-large-4-0,Mistral: Mistral Large 4,mistralai,5029314,175649847994,6202327153,181852175147,0.7,2.1,122954.89,13024.89,135979.78,rankings_day
+2026-12-05,openai/gpt-6-sol-pro-20260922,openai/gpt-6-sol-pro,OpenAI: GPT-6 Sol Pro,openai,47646,1890524904,39329229,1929854133,2.0,10.0,3781.05,393.29,4174.34,rankings_day
+2026-12-05,openai/gpt-5.2-codex-20260114,openai/gpt-5.2-codex,OpenAI: GPT-5.2-Codex,openai,41882,461668267,12448578,474116845,1.75,14.0,807.92,174.28,982.2,rankings_day
+2026-12-05,openai/gpt-6-luna-decisions-20261006,openai/gpt-6-luna-decisions,OpenAI: GPT-6 Luna Decisions,openai,44182699,146117130422,0,146117130422,,,,,,rankings_day
+2026-12-05,rekaai/reka-edge-2603,rekaai/reka-edge,Reka Edge,rekaai,1523179,305801825,7582536,313384361,0.1,0.1,30.58,0.76,31.34,rankings_day
+2026-12-05,google/gemini-3.1-flash-lite-image-20260630,google/gemini-3.1-flash-lite-image,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),google,1253737,1180823683,1406797568,2587621251,0.25,1.5,295.21,2110.2,2405.41,rankings_day
+2026-12-05,baai/bge-m3-20251117,baai/bge-m3,BAAI: bge-m3,baai,28586521,53297131317,0,53297131317,,,,,,rankings_day
+2026-12-05,anthropic/claude-4.8-opus-20260528,anthropic/claude-opus-4.8,Anthropic: Claude Opus 4.8,anthropic,4403207,133113110532,5518972567,138632083099,5.0,25.0,665565.55,137974.31,803539.86,rankings_day
+2026-12-05,bytedance-seed/seed-2.0-mini-20260224,bytedance-seed/seed-2.0-mini,ByteDance Seed: Seed-2.0-Mini,bytedance-seed,2682950,3113566469,354259822,3467826291,0.1,0.4,311.36,141.7,453.06,rankings_day
+2026-12-05,meta/muse-glimmer-30b-20260810,meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,meta,1219044,11496393565,755891645,12252285210,0.3,1.2,3448.92,907.07,4355.99,rankings_day
+2026-12-05,nvidia/nemotron-3.5-embed-1b-20261021,nvidia/nemotron-3.5-embed-1b,NVIDIA: Nemotron 3.5 Embed 1B (free),nvidia,358123,1832826950,0,1832826950,,,,,,rankings_day
+2026-12-05,morph/reflex-20261103,morph/reflex,Morph: Reflex,morph,1264636,1465642517,0,1465642517,,,,,,rankings_day
+2026-12-05,sourceful/riverflow-v2.6-pro-20261029,sourceful/riverflow-v2.6-pro,Sourceful: Riverflow V2.6 Pro,sourceful,14132,2476737,59001100,61477837,,,,,,rankings_day
+2026-12-05,black-forest-labs/flux-3-image-klein-20261015,black-forest-labs/flux-3-image-klein,Black Forest Labs: FLUX 3 Image Klein,black-forest-labs,393184,135029936,1641543200,1776573136,,,,,,rankings_day
+2026-12-05,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,NVIDIA: Nemotron 3 Nano Omni (free),nvidia,6023630,212145295620,9591660771,221736956391,,,,,,rankings_day
+2026-12-05,recraft/recraft-v4.1-utility-20260514,recraft/recraft-v4.1-utility,Recraft: Recraft V4.1 Utility,recraft,1203,207450,5022525,5229975,,,,,,rankings_day
+2026-12-05,heygen/heygen-voice-1-turbo-20261009,heygen/heygen-voice-1-turbo,HeyGen: HeyGen Voice Turbo (free),heygen,644447,51677337,0,51677337,,,,,,rankings_day
+2026-12-05,meta-llama/llama-4-scout-17b-16e-instruct,meta-llama/llama-4-scout,Meta: Llama 4 Scout,meta-llama,3254127,7818085140,425873217,8243958357,0.1,0.3,781.81,127.76,909.57,rankings_day
+2026-12-05,openai/text-embedding-3-large,openai/text-embedding-3-large,OpenAI: Text Embedding 3 Large (batch),openai,41030754,43493688190,0,43493688190,,,,,,rankings_day
+2026-12-05,x-ai/grok-voice-tts-1.0,x-ai/grok-voice-tts-1.0,SpaceXSI: Grok Voice TTS 1.0,x-ai,428638,14346829,0,14346829,,,,,,rankings_day
+2026-12-05,cloudflare/clef-flash,cloudflare/clef-flash,Cloudflare: Clef Flash,cloudflare,16478903,24476709373,0,24476709373,,,,,,rankings_day
+2026-12-05,gryphe/mythomax-l2-13b,gryphe/mythomax-l2-13b,MythoMax 13B,gryphe,499481,716833032,81340040,798173072,0.08,0.11,57.35,8.95,66.3,rankings_day
+2026-12-05,black-forest-labs/flux.2-klein-4b,black-forest-labs/flux.2-klein-4b,Black Forest Labs: FLUX.2 Klein 4B,black-forest-labs,48889,80570655,286614019,367184674,,,,,,rankings_day
+2026-12-05,cohere/rerank-5-pro-20261028,cohere/rerank-5-pro,Cohere: Rerank 5 Pro,cohere,232988,5502704837,0,5502704837,,,,,,rankings_day
+2026-12-05,recraft/recraft-v4-styles-pro-20260826,recraft/recraft-v4-styles-pro,Recraft: Recraft V4 Styles Pro,recraft,418,224429,1745150,1969579,,,,,,rankings_day
+2026-12-05,elevenlabs/eleven-multilingual-v2-20260930,elevenlabs/eleven-multilingual-v2,ElevenLabs: Eleven Multilingual v2,elevenlabs,51695,2087252,0,2087252,,,,,,rankings_day
+2026-12-05,openai/gpt-5.4-mini-20260317,openai/gpt-5.4-mini,OpenAI: GPT-5.4 Mini,openai,18691269,75432061604,3088036001,78520097605,0.75,4.5,56574.05,13896.16,70470.21,rankings_day
+2026-12-05,microsoft/microsoft-decision-1.1-20261117,microsoft/microsoft-decision-1.1,Microsoft: Microsoft-Decision-1.1,microsoft,26862660,29913593250,90583877,30004177127,,,,,,rankings_day
+2026-12-05,meta/muse-ember-20261109,meta/muse-ember,Meta: Muse Ember,meta,35456308,1281790136476,45594235011,1327384371487,0.1,0.5,128179.01,22797.12,150976.13,rankings_day
+2026-12-05,microsoft/phi-4,microsoft/phi-4,Microsoft: Phi 4,microsoft,1192846,967957314,218645366,1186602680,0.07,0.14,67.76,30.61,98.37,rankings_day
+2026-12-05,google/gemini-3.1-pro-preview-20260219,google/gemini-3.1-pro-preview,Google: Gemini 3.1 Pro Preview,google,7272557,66464692409,10212480049,76677172458,2.0,12.0,132929.38,122549.76,255479.14,rankings_day
+2026-12-05,google/gemini-2.5-flash-tts,google/gemini-2.5-flash-tts,Google: Gemini 2.5 Flash TTS,google,32518,1302644,7752037,9054681,,,,,,rankings_day
+2026-12-05,anthropic/claude-sonnet-5-20260630,anthropic/claude-sonnet-5,Anthropic: Claude Sonnet 5,anthropic,12224851,520208671906,7485496799,527694168705,2.0,10.0,1040417.34,74854.97,1115272.31,rankings_day
+2026-12-05,mistralai/voxtral-small-24b-2507,mistralai/voxtral-small-24b-2507,Mistral: Voxtral Small 24B 2507,mistralai,187666,81191050,25149597,106340647,0.1,0.3,8.12,7.54,15.66,rankings_day
+2026-12-05,tencent/hy-image-v3.5-preview-20260922,tencent/hy-image-v3.5-preview,Tencent: Hy Image 3.5 Preview,tencent,136735,42471982,2122725000,2165196982,,,,,,rankings_day
+2026-12-05,google/gemini-3.8-flash-20260902,google/gemini-3.8-flash,Google: Gemini 3.8 Flash,google,118091214,1637989789636,79392967785,1717382757421,0.825,4.125,1351341.58,327495.99,1678837.57,rankings_day
+2026-12-05,openai/gpt-5.3-codex-20260224,openai/gpt-5.3-codex,OpenAI: GPT-5.3-Codex,openai,209458,9316332492,100852083,9417184575,1.75,14.0,16303.58,1411.93,17715.51,rankings_day
+2026-12-05,bytedance-seed/seedream-5-0-lite-20260812,bytedance-seed/seedream-5-0-lite,ByteDance Seed: Seedream 5.0 Lite,bytedance-seed,17873,6192936,330823977,337016913,,,,,,rankings_day
+2026-12-05,qwen/qwen-plus-2025-01-25,qwen/qwen-plus,Qwen: Qwen-Plus,qwen,487606,1723752271,127713577,1851465848,0.26,0.78,448.18,99.62,547.8,rankings_day
+2026-12-05,openai/gpt-image-2.6-sunburst-20261104,openai/gpt-image-2.6-sunburst,OpenAI: GPT Image 2.6 Sunburst,openai,618704,1625035864,1014750876,2639786740,,,,,,rankings_day
+2026-12-05,baseten/bison-1-20261120,baseten/bison-1,Baseten: Bison 1,baseten,5361080,6371579020,13402781,6384981801,,,,,,rankings_day
+2026-12-05,microsoft/mai-image-2.7-20261117,microsoft/mai-image-2.7,Microsoft AI: MAI-Image-2.7,microsoft,43916,57966787,50042736,108009523,,,,,,rankings_day
+2026-12-05,voyageai/rerank-2.5-20260727,mongodb/rerank-2.5,VoyageAI by MongoDB: rerank-2.5,mongodb,6051256,31176165452,0,31176165452,,,,,,rankings_day
+2026-12-05,recraft/recraft-v4.1-pro-20260514,recraft/recraft-v4.1-pro,Recraft: Recraft V4.1 Pro,recraft,1895,339468,7936675,8276143,,,,,,rankings_day
+2026-12-05,sourceful/riverflow-v2-fast-20260130,sourceful/riverflow-v2-fast,Sourceful: Riverflow V2 Fast,sourceful,2885,701858,12044875,12746733,,,,,,rankings_day
+2026-12-05,baai/bge-base-en-v1.5-20251117,baai/bge-base-en-v1.5,BAAI: bge-base-en-v1.5,baai,1262948,1416094420,0,1416094420,,,,,,rankings_day
+2026-12-05,perplexity/pplx-embed-v2-context-0.6b-20261120,perplexity/pplx-embed-v2-context-0.6b,Perplexity: Embed V2 Context 0.6B,perplexity,1169712,5136497614,0,5136497614,,,,,,rankings_day
+2026-12-05,thedrummer/skyfall-36b-v2,thedrummer/skyfall-36b-v2,TheDrummer: Skyfall 36B V2,thedrummer,113944,274136508,15282658,289419166,0.55,0.8,150.78,12.23,163.01,rankings_day
+2026-12-05,intfloat/e5-large-v2-20251117,intfloat/e5-large-v2,Intfloat: E5-Large-v2,intfloat,8381,289178968,0,289178968,,,,,,rankings_day
+2026-12-05,qwen/qwen3.5-35b-a3b-20260224,qwen/qwen3.5-35b-a3b,Qwen: Qwen3.5-35B-A3B,qwen,5478502,27151628992,1302806495,28454435487,0.14,1.0,3801.23,1302.81,5104.04,rankings_day
+2026-12-05,google/gemini-4-hydrogen-20261112,google/gemini-4-hydrogen,Google: Gemini 4 Hydrogen,google,12795445,611748176470,18115815204,629863991674,1.5,7.5,917622.26,135868.61,1053490.87,rankings_day
+2026-12-05,liquid/lfm-2.5-24b-a2b-20261012,liquid/lfm-2.5-24b-a2b,LiquidAI: LFM2.5-24B-A2B,liquid,111990,618888963,135114032,754002995,0.05,0.7,30.94,94.58,125.52,rankings_day
+2026-12-05,deepseek/deepseek-chat-v3,deepseek/deepseek-chat,DeepSeek: DeepSeek V3,deepseek-ai,8986753,22685891030,1749860360,24435751390,0.32,0.89,7259.49,1557.38,8816.87,rankings_day
+2026-12-05,google/gemma-3-12b-it,google/gemma-3-12b-it,Google: Gemma 3 12B,google,46492640,6724000279,913575195,7637575474,0.05,0.15,336.2,137.04,473.24,rankings_day
+2026-12-05,meta-llama/llama-3.2-3b-instruct,meta-llama/llama-3.2-3b-instruct,Meta: Llama 3.2 3B Instruct,meta-llama,775758,481825825,86525959,568351784,0.05,0.33,24.09,28.55,52.64,rankings_day
+2026-12-05,google/gemini-decision-1-20261111,google/gemini-decision-1,Google: Gemini Decision 1,google,32814871,77660196211,0,77660196211,,,,,,rankings_day
+2026-12-05,qwen/qwen3.5-9b-20260310,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,qwen,13205652,43851682794,5624854497,49476537291,0.085,0.125,3727.39,703.11,4430.5,rankings_day
+2026-12-05,recraft/recraft-v4-styles-vector-20260826,recraft/recraft-v4-styles-vector,Recraft: Recraft V4 Styles Vector,recraft,449,70752,1895450,1966202,,,,,,rankings_day
+2026-12-05,anthropic/claude-sonnet-5.5-20260928,anthropic/claude-sonnet-5.5,Anthropic: Claude Sonnet 5.5,anthropic,69943980,3048162271814,51033647716,3099195919530,2.0,10.0,6096324.54,510336.48,6606661.02,rankings_day
+2026-12-05,perplexity/pplx-decider-v1.3-20261112,perplexity/pplx-decider-v1.3,Perplexity: Decider V1.3 (free),perplexity,296679659,573217051325,2159979644,575377030969,,,,,,rankings_day
+2026-12-05,upstage/solar-pro4-20260810,upstage/solar-pro4,Upstage: Solar Pro 4,upstage,14988564,257796701275,3696318074,261493019349,0.15,0.6,38669.51,2217.79,40887.3,rankings_day
+2026-12-05,openai/gpt-5.6-sol-20260709,openai/gpt-5.6-sol,OpenAI: GPT-5.6 Sol,openai,5258020,134292588807,4033680307,138326269114,5.0,30.0,671462.94,121010.41,792473.35,rankings_day
+2026-12-05,black-forest-labs/flux.2-max,black-forest-labs/flux.2-max,Black Forest Labs: FLUX.2 Max,black-forest-labs,3312,6243384,21611060,27854444,,,,,,rankings_day
+2026-12-05,aion-labs/aion-3.5-20260923,aion-labs/aion-3.5,AionLabs: Aion 3.5,aion-labs,149124,3071583622,186931139,3258514761,3.0,6.0,9214.75,1121.59,10336.34,rankings_day
+2026-12-05,bytedance-seed/seedream-5-5-20261112,bytedance-seed/seedream-5-5,ByteDance Seed: Seedream 5.5,bytedance-seed,310813,202829781,2950451210,3153280991,,,,,,rankings_day
+2026-12-05,bytedance-seed/seedream-5-0-flash-20261001,bytedance-seed/seedream-5-0-flash,ByteDance Seed: Seedream 5.0 Flash,bytedance-seed,282266,196445941,2695174157,2891620098,,,,,,rankings_day
+2026-12-05,google/gemini-3-pro-image-preview-20251120,google/gemini-3-pro-image-preview,Google: Nano Banana Pro (Gemini 3 Pro Image Preview),google,222892,223014732,364780084,587794816,2.0,12.0,446.03,4377.36,4823.39,rankings_day
+2026-12-05,z-ai/glm-4.7-20251222,z-ai/glm-4.7,Z.ai: GLM 4.7,z-ai,2850616,42711743961,2241407493,44953151454,0.4,1.75,17084.7,3922.46,21007.16,rankings_day
+2026-12-05,openai/gpt-5.5-20260423,openai/gpt-5.5,OpenAI: GPT-5.5,openai,3556509,31784044669,1208276598,32992321267,5.0,30.0,158920.22,36248.3,195168.52,rankings_day
+2026-12-05,openai/gpt-4o-2024-08-06,openai/gpt-4o-2024-08-06,OpenAI: GPT-4o (2024-08-06),openai,1147100,1532773965,57919792,1590693757,2.5,10.0,3831.93,579.2,4411.13,rankings_day
+2026-12-05,meta/muse-spark-1.1-20260709,meta/muse-spark-1.1,Meta: Muse Spark 1.1,meta,78405,1782779751,64135879,1846915630,1.25,4.25,2228.47,272.58,2501.05,rankings_day
+2026-12-05,x-ai/grok-4.5-20260708,x-ai/grok-4.5,SpaceXSI: Grok 4.5,x-ai,4760898,92604099342,2931923724,95536023066,2.0,6.0,185208.2,17591.54,202799.74,rankings_day
+2026-12-05,meta/muse-spark-open-20261015,meta/muse-spark-open,Meta: Muse Spark Open,meta,1659323,57113336927,6027347336,63140684263,1.25,4.25,71391.67,25616.23,97007.9,rankings_day
+2026-12-05,perplexity/pplx-decider-v1.2-20261016,perplexity/pplx-decider-v1.2,Perplexity: Decider V1.2,perplexity,267606903,501314958592,1742309993,503057268585,,,,,,rankings_day
+2026-12-05,krea/krea-2-large-20260720,krea/krea-2-large,Krea: Krea 2 Large,krea,2694,1071802,11247450,12319252,,,,,,rankings_day
+2026-12-05,aion-labs/aion-3.5-mini-20260923,aion-labs/aion-3.5-mini,AionLabs: Aion 3.5 Mini,aion-labs,146304,2427718966,221199645,2648918611,0.7,1.4,1699.4,309.68,2009.08,rankings_day
+2026-12-05,deepseek/deepseek-chat-v3-0324,deepseek/deepseek-chat-v3-0324,DeepSeek: DeepSeek V3 0324,deepseek,3565385,18735917659,862669349,19598587008,0.25,1.0,4683.98,862.67,5546.65,rankings_day
+2026-12-05,qwen/qwen3-next-80b-a3b-instruct-2509,qwen/qwen3-next-80b-a3b-instruct,Qwen: Qwen3 Next 80B A3B Instruct,qwen,2301815,8595040763,622327332,9217368095,0.1,1.1,859.5,684.56,1544.06,rankings_day
+2026-12-05,liquid/d1.2-20261116,liquid/d1.2,LiquidAI: d1.2,liquid,42744362,56898112751,0,56898112751,,,,,,rankings_day
+2026-12-05,voyageai/rerank-3-lite-20260930,mongodb/rerank-3-lite,VoyageAI by MongoDB: rerank-3-lite,mongodb,1628495,22477189346,0,22477189346,,,,,,rankings_day
+2026-12-05,openai/gpt-image-2.5-sunburst-20260908,openai/gpt-image-2.5-sunburst,OpenAI: GPT Image 2.5 Sunburst,openai,1305799,2933411015,954053393,3887464408,,,,,,rankings_day
+2026-12-05,qwen/qwen-image-2.1-pro-20261016,qwen/qwen-image-2.1-pro,Qwen: Qwen Image 2.1 Pro,qwen,8494,2770919,38802450,41573369,,,,,,rankings_day
+2026-12-05,elevenlabs/eleven-turbo-v2.5-20260930,elevenlabs/eleven-turbo-v2.5,ElevenLabs: Eleven Turbo v2.5,elevenlabs,12023,362368,0,362368,,,,,,rankings_day
+2026-12-05,google/gemini-3.1-flash-lite-20260507,google/gemini-3.1-flash-lite,Google: Gemini 3.1 Flash Lite,google,168723527,573205871023,28528921092,601734792115,0.25,1.5,143301.47,42793.38,186094.85,rankings_day
+2026-12-05,mistralai/mistral-small-24b-instruct-2501,mistralai/mistral-small-24b-instruct-2501,Mistral: Mistral Small 3,mistralai,2010646,3707790856,408853690,4116644546,0.05,0.08,185.39,32.71,218.1,rankings_day
+2026-12-05,baseten/mammoth-1-20261021,baseten/mammoth-1,Baseten: Mammoth 1,baseten,4184835,7273011470,12797727,7285809197,,,,,,rankings_day
+2026-12-05,openai/text-embedding-3-small,openai/text-embedding-3-small,OpenAI: Text Embedding 3 Small (batch),openai,177155336,159086137339,0,159086137339,,,,,,rankings_day
+2026-12-05,cohere/command-r7b-12-2024,cohere/command-r7b-12-2024,Cohere: Command R7B (12-2024),cohere,150921,193502249,25198430,218700679,0.0375,0.15,7.26,3.78,11.04,rankings_day
+2026-12-05,mistralai/ministral-8b-2512,mistralai/ministral-8b-2512,Mistral: Ministral 3 8B 2512,mistralai,2560203,6096019462,338006180,6434025642,0.15,0.15,914.4,50.7,965.1,rankings_day
+2026-12-05,anthropic/claude-4.1-opus-20250805,anthropic/claude-opus-4.1,Anthropic: Claude Opus 4.1,anthropic,45814,409007030,30925449,439932479,15.0,75.0,6135.11,2319.41,8454.52,rankings_day
+2026-12-05,openai/gpt-4o,openai/gpt-4o,OpenAI: GPT-4o,openai,6713424,8848731993,767695806,9616427799,2.5,10.0,22121.83,7676.96,29798.79,rankings_day
+2026-12-05,stepfun/step-3.7-flash-20260528,stepfun/step-3.7-flash,StepFun: Step 3.7 Flash,stepfun,768657,11052110799,1299842402,12351953201,0.2,1.15,2210.42,1494.82,3705.24,rankings_day
+2026-12-05,xiaomi/mimo-v2.6-pro-20260921,xiaomi/mimo-v2.6-pro,Xiaomi: MiMo-V2.6-Pro,xiaomi,15876831,807754116835,15283023353,823037140188,0.435,0.87,351373.04,13296.23,364669.27,rankings_day
+2026-12-05,nvidia/nemotron-3-nano-30b-a3b,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,nvidia,635892,6915563411,756185130,7671748541,0.06,0.24,414.93,181.48,596.41,rankings_day
+2026-12-05,elevenlabs/eleven-v4-turbo-20260930,elevenlabs/eleven-v4-turbo,ElevenLabs: Eleven v4 Turbo,elevenlabs,1446981,39504304,0,39504304,,,,,,rankings_day
+2026-12-05,openai/gpt-image-2.6-flare-20261104,openai/gpt-image-2.6-flare,OpenAI: GPT Image 2.6 Flare,openai,325958,527091185,517984482,1045075667,,,,,,rankings_day
+2026-12-05,black-forest-labs/flux.2-pro,black-forest-labs/flux.2-pro,Black Forest Labs: FLUX.2 Pro,black-forest-labs,40461,68839000,246188740,315027740,,,,,,rankings_day
+2026-12-05,deepseek/deepseek-v4-pro-20260813,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,deepseek,39587789,799325658742,22600471997,821926130739,0.1307,4.4,104471.86,99442.08,203913.94,rankings_day
+2026-12-05,openai/gpt-oss-safeguard-20b,openai/gpt-oss-safeguard-20b,OpenAI: gpt-oss-safeguard-20b,openai,4126490,9107694947,1029870744,10137565691,0.17,0.36,1548.31,370.75,1919.06,rankings_day
+2026-12-05,heygen/heygen-voice-1-20261009,heygen/heygen-voice-1,HeyGen: HeyGen Voice,heygen,23636,1085314,0,1085314,,,,,,rankings_day
+2026-12-05,nousresearch/hermes-4-405b,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,nousresearch,423612,1535779799,94969110,1630748909,1.0,3.0,1535.78,284.91,1820.69,rankings_day
+2026-12-05,google/gemini-3.1-flash-lite-preview-20260303,google/gemini-3.1-flash-lite-preview,Google: Gemini 3.1 Flash Lite Preview,google,19031365,89335023682,3420667378,92755691060,0.25,1.5,22333.76,5131.0,27464.76,rankings_day
+2026-12-05,openai/gpt-image-2,openai/gpt-image-2,OpenAI: GPT Image 2,openai,677910,744060220,483570293,1227630513,,,,,,rankings_day
+2026-12-05,z-ai/glm-4.5-air,z-ai/glm-4.5-air,Z.ai: GLM 4.5 Air,z-ai,527024,2540195269,154057703,2694252972,0.2,1.1,508.04,169.46,677.5,rankings_day
+2026-12-05,openai/gpt-5.4-20260305,openai/gpt-5.4,OpenAI: GPT-5.4,openai,4401489,39031206303,2486783599,41517989902,2.5,15.0,97578.02,37301.75,134879.77,rankings_day
+2026-12-05,openai/gpt-5.2-pro-20251211,openai/gpt-5.2-pro,OpenAI: GPT-5.2 Pro,openai,6520,9047755,953585,10001340,21.0,168.0,190.0,160.2,350.2,rankings_day
+2026-12-05,qwen/qwen3-coder-flash,qwen/qwen3-coder-flash,Qwen: Qwen3 Coder Flash,qwen,191861,1334083083,56270618,1390353701,0.195,0.975,260.15,54.86,315.01,rankings_day
+2026-12-05,respan/span-02-20261015,respan/span-02,Respan: Span-02,respan,9940917,15524541534,0,15524541534,,,,,,rankings_day
+2026-12-05,qwen/qwen3-reranker-8b,qwen/qwen3-reranker-8b,Qwen3 Reranker 8B,qwen,1281889,12995414513,0,12995414513,,,,,,rankings_day
+2026-12-05,google/gemini-3.1-flash-tts-preview,google/gemini-3.1-flash-tts-preview,Google: Gemini 3.1 Flash TTS Preview,google,458412,43112628,170077749,213190377,,,,,,rankings_day
+2026-12-05,z-ai/glm-4.6,z-ai/glm-4.6,Z.ai: GLM 4.6,z-ai,1130651,16203663856,895647837,17099311693,0.5,2.0,8101.83,1791.3,9893.13,rankings_day
+2026-12-05,microsoft/mai-voice-2.1-flash-20261001,microsoft/mai-voice-2.1-flash,Microsoft AI: MAI-Voice-2.1-Flash,microsoft,607850,5496830,0,5496830,,,,,,rankings_day
+2026-12-05,sentence-transformers/all-minilm-l6-v2-20251117,sentence-transformers/all-minilm-l6-v2,Sentence Transformers: all-MiniLM-L6-v2,sentence-transformers,1175718,432993924,0,432993924,,,,,,rankings_day
+2026-12-05,google/gemini-3.5-transcribe-20260827,google/gemini-3.5-transcribe,Google: Gemini 3.5 Transcribe,google,480523,204968035,26503511,231471546,,,,,,rankings_day
+2026-12-05,mistralai/mistral-embed-2312,mistralai/mistral-embed-2312,Mistral: Mistral Embed 2312,mistralai,1258527,3444344785,0,3444344785,,,,,,rankings_day
+2026-12-05,mistralai/mistral-large,mistralai/mistral-large,Mistral Large,mistralai,54633,252487194,83346196,335833390,,,,,,rankings_day
+2026-12-05,openai/text-embedding-ada-002,openai/text-embedding-ada-002,OpenAI: Text Embedding Ada 002 (batch),openai,4031600,2108985178,0,2108985178,,,,,,rankings_day
+2026-12-05,x-ai/grok-imagine-image-2.0-20260811,x-ai/grok-imagine-image-2.0,xAI: Grok Imagine Image 2.0,x-ai,115223,45408047,482041325,527449372,,,,,,rankings_day
+2026-12-05,qwen/qwen-2.5-72b-instruct,qwen/qwen-2.5-72b-instruct,Qwen2.5 72B Instruct,qwen,1680600,1599959696,182380191,1782339887,0.36,0.4,575.99,72.95,648.94,rankings_day
+2026-12-05,qwen/qwen3.7-flash-20260727,qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,qwen,118867923,317793474143,33908098405,351701572548,0.03,0.13,9533.8,4408.05,13941.85,rankings_day
+2026-12-05,meta-llama/llama-4-maverick-17b-128e-instruct,meta-llama/llama-4-maverick,Meta: Llama 4 Maverick,meta-llama,6843209,9954978088,860430805,10815408893,0.35,1.0,3484.24,860.43,4344.67,rankings_day
+2026-12-05,typesafe/jev-1.14-20261014,typesafe/jev-1.14,TypeSafe: Jev 1.14,typesafe,769380455,2557078672630,215690844468,2772769517098,,,,,,rankings_day
+2026-12-05,google/gemini-3.7-flash-20260813,google/gemini-3.7-flash,Google: Gemini 3.7 Flash,google,46314160,247646543026,16337725947,263984268973,0.75,3.75,185734.91,61266.47,247001.38,rankings_day
+2026-12-05,deepseek/deepseek-v4-flash-20260731,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,deepseek,448024590,2342114581161,157594280435,2499708861596,0.06,0.18,140526.87,28366.97,168893.84,rankings_day
+2026-12-05,google/gemma-4-31b-it-20260402,google/gemma-4-31b-it,Google: Gemma 4 31B,google,140164896,618121015160,48231822538,666352837698,0.2,0.4,123624.2,19292.73,142916.93,rankings_day
+2026-12-05,google/gemini-3.8-flash-tts-20260922,google/gemini-3.8-flash-tts,Google: Gemini 3.8 Flash TTS,google,2623574,178806405,681063456,859869861,,,,,,rankings_day
+2026-12-05,inclusionai/ling-3.0-flash-20260723,inclusionai/ling-3.0-flash,inclusionAI: Ling 3.0 Flash,inclusionai,17548092,113031314436,10489258672,123520573108,0.021,0.063,2373.66,660.82,3034.48,rankings_day
+2026-12-05,qwen/qwen3-32b-04-28,qwen/qwen3-32b,Qwen: Qwen3 32B,qwen,16176965,22514528757,2933437791,25447966548,0.08,0.28,1801.16,821.36,2622.52,rankings_day
+2026-12-05,voyageai/rerank-2.5-lite-20260727,mongodb/rerank-2.5-lite,VoyageAI by MongoDB: rerank-2.5-lite,mongodb,1892935,55476998608,0,55476998608,,,,,,rankings_day
+2026-12-05,openai/gpt-5.1-codex-max-20251204,openai/gpt-5.1-codex-max,OpenAI: GPT-5.1-Codex-Max,openai,15764,116448231,7240333,123688564,1.25,10.0,145.56,72.4,217.96,rankings_day
+2026-12-05,deepseek/deepseek-v3.1-terminus,deepseek/deepseek-v3.1-terminus,DeepSeek: DeepSeek V3.1 Terminus,deepseek,639431,4343438095,262229668,4605667763,0.27,1.0,1172.73,262.23,1434.96,rankings_day
+2026-12-05,black-forest-labs/flux.2-flex,black-forest-labs/flux.2-flex,Black Forest Labs: FLUX.2 Flex,black-forest-labs,1772,4467858,10908246,15376104,,,,,,rankings_day
+2026-12-05,xiaomi/mimo-v2.6-flash-20260921,xiaomi/mimo-v2.6-flash,Xiaomi: MiMo-V2.6-Flash,xiaomi,38925709,1547094878698,26944606922,1574039485620,0.14,0.28,216593.28,7544.49,224137.77,rankings_day
+2026-12-05,qwen/qwen3-vl-235b-a22b-instruct,qwen/qwen3-vl-235b-a22b-instruct,Qwen: Qwen3 VL 235B A22B Instruct,qwen,8675641,30795125367,1215894946,32011020313,0.21,1.9,6466.98,2310.2,8777.18,rankings_day
+2026-12-05,microsoft/mai-voice-2,microsoft/mai-voice-2,Microsoft AI: MAI-Voice-2,microsoft,65438,3714405,0,3714405,,,,,,rankings_day
+2026-12-05,qwen/qwen3-coder-480b-a35b-07-25,qwen/qwen3-coder,Qwen: Qwen3 Coder 480B A35B,qwen,520372,11050627475,144067138,11194694613,0.3,1.0,3315.19,144.07,3459.26,rankings_day
+2026-12-05,z-ai/glm-5.2-20260616,z-ai/glm-5.2,Z.ai: GLM 5.2,z-ai,32066303,948107093870,24697551217,972804645087,0.007,5.8,6636.75,143245.8,149882.55,rankings_day
+2026-12-05,qwen/qwen3.5-flash-20260224,qwen/qwen3.5-flash-02-23,Qwen: Qwen3.5-Flash,qwen,23023365,37391454001,4730601573,42122055574,0.065,0.26,2430.44,1229.96,3660.4,rankings_day
+2026-12-05,google/gemini-3.1-flash-image-20260528,google/gemini-3.1-flash-image,Google: Nano Banana 2 (Gemini 3.1 Flash Image),google,2997482,3672467385,3421226832,7093694217,0.5,3.0,1836.23,10263.68,12099.91,rankings_day
+2026-12-05,microsoft/mai-voice-2.1-20261001,microsoft/mai-voice-2.1,Microsoft AI: MAI-Voice-2.1,microsoft,74675,2399681,0,2399681,,,,,,rankings_day
+2026-12-05,qwen/qwen3.6-flash,qwen/qwen3.6-flash,Qwen: Qwen3.6 Flash,qwen,1273696,7619295751,572888439,8192184190,0.1875,1.125,1428.62,644.5,2073.12,rankings_day
+2026-12-05,voyageai/rerank-3-20260930,mongodb/rerank-3,VoyageAI by MongoDB: rerank-3,mongodb,1159304,14217299160,0,14217299160,,,,,,rankings_day
+2026-12-05,openai/gpt-5-2025-08-07,openai/gpt-5,OpenAI: GPT-5,openai,1014264,5004144232,1197418520,6201562752,1.25,10.0,6255.18,11974.19,18229.37,rankings_day
+2026-12-05,google/gemini-embedding-2,google/gemini-embedding-2,Google: Gemini Embedding 2 (batch),google,71286695,22808770777,0,22808770777,,,,,,rankings_day
+2026-12-05,krea/krea-2-medium-20260720,krea/krea-2-medium,Krea: Krea 2 Medium,krea,1947,399621,8128725,8528346,,,,,,rankings_day
+2026-12-05,meta-llama/llama-3.1-8b-instruct,meta-llama/llama-3.1-8b-instruct,Meta: Llama 3.1 8B Instruct,meta-llama,32513932,24740909619,4958197433,29699107052,0.05,0.08,1237.05,396.66,1633.71,rankings_day
+2026-12-05,fish-audio/s2.1-pro-20260729,fish-audio/s2.1-pro,Fish Audio: S2.1 Pro,fish-audio,165964,6412935,0,6412935,,,,,,rankings_day
+2026-12-05,perplexity/sonar-pro-search,perplexity/sonar-pro-search,Perplexity: Sonar Pro Search,perplexity,104459,167203246,88311338,255514584,3.0,15.0,501.61,1324.67,1826.28,rankings_day
+2026-12-05,qwen/qwen4-max-20261115,qwen/qwen4-max,Qwen: Qwen4 Max,qwen,6771875,388735380569,6873031520,395608412089,1.425,4.275,553947.92,29382.21,583330.13,rankings_day
+2026-12-05,thedrummer/cydonia-24b-v4.1,thedrummer/cydonia-24b-v4.1,TheDrummer: Cydonia 24B V4.1,thedrummer,380646,1287712729,56171232,1343883961,0.3,0.5,386.31,28.09,414.4,rankings_day
+2026-12-05,meta/muse-spark-1.2-20260805,meta/muse-spark-1.2,Meta: Muse Spark 1.2,meta,194794,4282574301,324995439,4607569740,1.25,4.25,5353.22,1381.23,6734.45,rankings_day
+2026-12-05,ricursiveai/ripple-65b-preview-20261104,ricursiveai/ripple-65b-preview,Ricursive: Ripple 65B Preview,ricursiveai,71315,972040908,51116058,1023156966,0.2,0.6,194.41,30.67,225.08,rankings_day
+2026-12-05,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,Qwen: Qwen3 Embedding 8B,qwen,72824082,181470492402,0,181470492402,,,,,,rankings_day
+2026-12-05,openai/gpt-4o-transcribe,openai/gpt-4o-transcribe,OpenAI: GPT-4o Transcribe,openai,248213,86509958,22340070,108850028,,,,,,rankings_day
+2026-12-05,nvidia/nemotron-3-super-120b-a12b-20230311,nvidia/nemotron-3-super-120b-a12b,NVIDIA: Nemotron 3 Super,nvidia,1269298,6002171300,657392873,6659564173,0.075,0.4,450.16,262.96,713.12,rankings_day
+2026-12-05,openai/gpt-4o-mini-transcribe,openai/gpt-4o-mini-transcribe,OpenAI: GPT-4o Mini Transcribe,openai,927059,384938165,107109917,492048082,,,,,,rankings_day
+2026-12-05,z-ai/glm-5.3-flashx-legal-20261102,z-ai/glm-5.3-flashx-legal,Z.ai: GLM 5.3 FlashX Legal,z-ai,595807,18402217063,858381113,19260598176,0.37,1.25,6808.82,1072.98,7881.8,rankings_day
+2026-12-05,parallel/decisions-fast-20261106,parallel/decisions-fast,Parallel: Decisions Fast,parallel,54967,319114951,0,319114951,,,,,,rankings_day
+2026-12-05,anthropic/claude-4.6-sonnet-20260217,anthropic/claude-sonnet-4.6,Anthropic: Claude Sonnet 4.6,anthropic,11769603,174234031570,6280966322,180514997892,3.0,15.0,522702.09,94214.49,616916.58,rankings_day
+2026-12-05,baseten/groundhog-1-20261120,baseten/groundhog-1,Baseten: Groundhog 1,baseten,2340777,2237851784,5853494,2243705278,,,,,,rankings_day
+2026-12-05,anthropic/claude-4.7-opus-20260416,anthropic/claude-opus-4.7,Anthropic: Claude Opus 4.7,anthropic,1904524,21217230528,1298600225,22515830753,5.0,25.0,106086.15,32465.01,138551.16,rankings_day
+2026-12-05,google/gemini-3.5-flash-20260519,google/gemini-3.5-flash,Google: Gemini 3.5 Flash,google,9585246,52956829996,7918272403,60875102399,1.5,9.0,79435.24,71264.45,150699.69,rankings_day
+2026-12-05,microsoft/mai-image-2.6-20260904,microsoft/mai-image-2.6,Microsoft AI: MAI-Image-2.6,microsoft,22884,24833977,23170849,48004826,,,,,,rankings_day
+2026-12-05,mistralai/codestral-embed-2505,mistralai/codestral-embed-2505,Mistral: Codestral Embed 2505,mistralai,101022,630147726,0,630147726,,,,,,rankings_day
+2026-12-05,sentence-transformers/multi-qa-mpnet-base-dot-v1-20251117,sentence-transformers/multi-qa-mpnet-base-dot-v1,Sentence Transformers: multi-qa-mpnet-base-dot-v1,sentence-transformers,2671,635260,0,635260,,,,,,rankings_day
+2026-12-05,cohere/command-r-08-2024,cohere/command-r-08-2024,Cohere: Command R (08-2024),cohere,51352,82278841,10013488,92292329,0.15,0.6,12.34,6.01,18.35,rankings_day
+2026-12-05,openai/gpt-5-pro-2025-10-06,openai/gpt-5-pro,OpenAI: GPT-5 Pro,openai,3501,1358785,1421011,2779796,15.0,120.0,20.38,170.52,190.9,rankings_day
+2026-12-05,openai/gpt-6-luna-20260922,openai/gpt-6-luna,OpenAI: GPT-6 Luna,openai,639455513,7107473766529,314701267024,7422175033553,0.1,0.5,710747.38,157350.63,868098.01,rankings_day
+2026-12-05,deepgram/aura-2-20260716,deepgram/aura-2,Deepgram: Aura-2,deepgram,22277,461877,0,461877,,,,,,rankings_day
+2026-12-05,aion-labs/aion-3.0-20260707,aion-labs/aion-3.0,AionLabs: Aion-3.0,aion-labs,85353,740929968,76588127,817518095,3.0,6.0,2222.79,459.53,2682.32,rankings_day
+2026-12-05,google/gemma-3-27b-it,google/gemma-3-27b-it,Google: Gemma 3 27B,google,22804692,14586738996,1809979201,16396718197,0.08,0.45,1166.94,814.49,1981.43,rankings_day
+2026-12-05,google/lyria-3-clip-preview-20260330,google/lyria-3-clip-preview,Google: Lyria 3 Clip Preview,google,29145,6221356,806382,7027738,0.0,0.0,0.0,0.0,0.0,rankings_day
+2026-12-05,meta-llama/llama-guard-4-12b,meta-llama/llama-guard-4-12b,Meta: Llama Guard 4 12B,meta-llama,2415663,1963155771,9819050,1972974821,0.18,0.18,353.37,1.77,355.14,rankings_day
+2026-12-05,mistralai/mistral-large-2512,mistralai/mistral-large-2512,Mistral: Mistral Large 3 2512,mistralai,1570703,2991767800,299858286,3291626086,0.5,1.5,1495.88,449.79,1945.67,rankings_day
+2026-12-05,deepseek/deepseek-v3.2-20251201,deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,deepseek,36981612,278983865680,14379627488,293363493168,0.28,0.42,78115.48,6039.44,84154.92,rankings_day
+2026-12-05,moonshotai/kimi-k3-20260715,moonshotai/kimi-k3,MoonshotAI: Kimi K3,moonshotai,13833423,761614929699,13235605444,774850535143,0.192,15.9,146230.07,210446.13,356676.2,rankings_day
+2026-12-05,bytedance-seed/seedream-4.5-20251203,bytedance-seed/seedream-4.5,ByteDance Seed: Seedream 4.5,bytedance-seed,45987,38354275,912335854,950690129,,,,,,rankings_day
+2026-12-05,google/gemini-4-argon-20261013,google/gemini-4-argon,Google: Gemini 4 Argon,google,23501439,444726438443,20849737238,465576175681,4.0,20.0,1778905.75,416994.74,2195900.49,rankings_day
+2026-12-05,meta/muse-spark-1.3-contributor-20260902,meta/muse-spark-1.3-contributor,Meta: Muse Spark 1.3 Contributor,meta,40587303,3348861521624,37988644612,3386850166236,0.1,0.2,334886.15,7597.73,342483.88,rankings_day
+2026-12-05,google/gemma-3-4b-it,google/gemma-3-4b-it,Google: Gemma 3 4B,google,7394274,1113835811,304936774,1418772585,0.05,0.1,55.69,30.49,86.18,rankings_day
+2026-12-05,minimax/minimax-m3.1-flash-20261019,minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax,62026613,4629244487635,75856572212,4705101059847,0.075,0.3,347193.34,22756.97,369950.31,rankings_day
+2026-12-05,prism-ml/ternary-bonsai-2-9b-20261015,prism-ml/ternary-bonsai-2-9b,PrismML: Ternary Bonsai 2 9B,prism-ml,42075,63940242,50311147,114251389,0.08,0.13,5.12,6.54,11.66,rankings_day
+2026-12-05,baidu/ernie-5.5-flash-preview-20261110,baidu/ernie-5.5-flash-preview,Baidu: ERNIE-5.5-Flash-Preview (free),baidu,28973830,2951759177683,43004687526,2994763865209,,,,,,rankings_day
+2026-12-05,perplexity/sonar-pro,perplexity/sonar-pro,Perplexity: Sonar Pro,perplexity,833350,464116398,410870158,874986556,3.0,15.0,1392.35,6163.05,7555.4,rankings_day
+2026-12-05,voyageai/voyage-4-lite-20260727,mongodb/voyage-4-lite,VoyageAI by MongoDB: voyage-4-lite,mongodb,4355813,21007431751,0,21007431751,,,,,,rankings_day
+2026-12-05,tencent/hy-mt2-1.8b-20260521,tencent/hy-mt2-1.8b,Tencent: Hy-MT2-1.8B,tencent,149445,15413495,5625336,21038831,0.044,0.177,0.68,1.0,1.68,rankings_day
+2026-12-05,openai/gpt-5.2-20251211,openai/gpt-5.2,OpenAI: GPT-5.2,openai,2852974,14878470669,855125093,15733595762,1.75,14.0,26037.32,11971.75,38009.07,rankings_day
+2026-12-05,google/gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,Google: Gemini 2.5 Flash Lite,google,128679913,250257179830,31920200381,282177380211,0.1,0.4,25025.72,12768.08,37793.8,rankings_day
+2026-12-05,mistralai/ministral-14b-2512,mistralai/ministral-14b-2512,Mistral: Ministral 3 14B 2512,mistralai,978286,2577495209,962146903,3539642112,0.2,0.2,515.5,192.43,707.93,rankings_day
+2026-12-05,deepseek/deepseek-v4.1-flash-20260910,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,deepseek,518495397,13109126149926,300560398561,13409686548487,0.0503,0.48,659389.05,144268.99,803658.04,rankings_day
+2026-12-05,mistralai/mistral-small-3.2-24b-instruct-2506,mistralai/mistral-small-3.2-24b-instruct,Mistral: Mistral Small 3.2 24B,mistralai,11151873,21903057686,1511028375,23414086061,0.075,0.2,1642.73,302.21,1944.94,rankings_day
+2026-12-05,aion-labs/aion-3.0-mini-20260707,aion-labs/aion-3.0-mini,AionLabs: Aion-3.0-Mini,aion-labs,55653,654072522,47135064,701207586,0.7,1.4,457.85,65.99,523.84,rankings_day
+2026-12-05,google/gemma-4-26b-a4b-it-20260403,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,google,224415510,469402472862,31806719807,501209192669,0.0675,0.225,31684.67,7156.51,38841.18,rankings_day
+2026-12-05,perplexity/sonar,perplexity/sonar,Perplexity: Sonar,perplexity,2851916,1419994676,1148992283,2568986959,1.0,1.0,1419.99,1148.99,2568.98,rankings_day
+2026-12-05,qwen/qwen3-coder-next-2025-02-03,qwen/qwen3-coder-next,Qwen: Qwen3 Coder Next,qwen,749961,23526663732,288688084,23815351816,0.12,0.8,2823.2,230.95,3054.15,rankings_day
+2026-12-05,openai/gpt-6-astra-20260903,openai/gpt-6-astra,OpenAI: GPT-6 Astra,openai,3293124,145304310944,1875664501,147179975445,10.0,50.0,1453043.11,93783.23,1546826.34,rankings_day
+2026-12-05,z-ai/glm-5-turbo-20260315,z-ai/glm-5-turbo,Z.ai: GLM 5 Turbo,z-ai,93570,3123726345,129381523,3253107868,1.2,4.0,3748.47,517.53,4266.0,rankings_day
+2026-12-05,google/gemini-2.5-flash-image,google/gemini-2.5-flash-image,Google: Nano Banana (Gemini 2.5 Flash Image),google,565874,683352741,483762445,1167115186,0.3,2.5,205.01,1209.41,1414.42,rankings_day
+2026-12-05,z-ai/glm-4.7-flash-20260119,z-ai/glm-4.7-flash,Z.ai: GLM 4.7 Flash,z-ai,2092444,7003372662,556575927,7559948589,0.0605,0.4,423.7,222.63,646.33,rankings_day
+2026-12-05,amazon/nova-pro-v1,amazon/nova-pro-v1,Amazon: Nova Pro 1.0,amazon,74898,146826034,10677395,157503429,0.8,3.2,117.46,34.17,151.63,rankings_day
+2026-12-05,perplexity/pplx-decider-flash-v1.2-20261016,perplexity/pplx-decider-flash-v1.2,Perplexity: Decider Flash V1.2,perplexity,11043383,17289846177,66109087,17355955264,,,,,,rankings_day
+2026-12-05,moonshotai/kimi-k2.5-0127,moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,moonshotai,2128715,21441070340,1575486672,23016557012,0.5,2.5,10720.54,3938.72,14659.26,rankings_day
+2026-12-05,meta-llama/llama-3.3-70b-instruct,meta-llama/llama-3.3-70b-instruct,Meta: Llama 3.3 70B Instruct,meta-llama,18357772,24818186726,1844797021,26662983747,0.59,0.79,14642.73,1457.39,16100.12,rankings_day
+2026-12-05,deepseek/deepseek-r1-0528,deepseek/deepseek-r1-0528,DeepSeek: R1 0528,deepseek,1169647,9548897520,1923305527,11472203047,0.5,2.15,4774.45,4135.11,8909.56,rankings_day
+2026-12-05,moonshotai/kimi-k2.7-code-20260612,moonshotai/kimi-k2.7-code,MoonshotAI: Kimi K2.7 Code,moonshotai,1327104,49233403660,1044218135,50277621795,0.63,3.5,31017.04,3654.76,34671.8,rankings_day
+2026-12-05,elevenlabs/eleven-v3-conversational-20260930,elevenlabs/eleven-v3-conversational,ElevenLabs: Eleven v3 Conversational,elevenlabs,12588,355111,0,355111,,,,,,rankings_day
+2026-12-05,openai/gpt-5.6-terra-20260709,openai/gpt-5.6-terra,OpenAI: GPT-5.6 Terra,openai,5643478,94757075486,2127684973,96884760459,2.0,12.0,189514.15,25532.22,215046.37,rankings_day
+2026-12-05,aion-labs/aion-2.0-20260223,aion-labs/aion-2.0,AionLabs: Aion-2.0,aion-labs,103943,938759076,102550616,1041309692,0.8,1.6,751.01,164.08,915.09,rankings_day
+2026-12-05,qwen/qwen3-vl-30b-a3b-instruct,qwen/qwen3-vl-30b-a3b-instruct,Qwen: Qwen3 VL 30B A3B Instruct,qwen,8892027,10992648206,1013278342,12005926548,0.15,0.6,1648.9,607.97,2256.87,rankings_day
+2026-12-05,qwen/qwen3-235b-a22b-07-25,qwen/qwen3-235b-a22b-2507,Qwen: Qwen3 235B A22B Instruct 2507,qwen,12012466,42233576900,2756989993,44990566893,0.14,0.8,5912.7,2205.59,8118.29,rankings_day
+2026-12-05,venice/uncensored,cognitivecomputations/dolphin-mistral-24b-venice-edition,Venice: Uncensored,venice,632928,1736981309,155136471,1892117780,0.2,0.9,347.4,139.62,487.02,rankings_day
+2026-12-05,deepseek/deepseek-v4-flash-20260423,deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,deepseek,189919527,1666532936761,99414649069,1765947585830,0.09,0.18,149987.96,17894.64,167882.6,rankings_day
+2026-12-05,openai/gpt-5.6-sol-pro-20260709,openai/gpt-5.6-sol-pro,OpenAI: GPT-5.6 Sol Pro,openai,77930,6769698286,124836523,6894534809,5.0,30.0,33848.49,3745.1,37593.59,rankings_day
+2026-12-05,google/gemini-3.1-flash-image-preview-20260226,google/gemini-3.1-flash-image-preview,Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),google,233899,219237933,294587620,513825553,0.5,3.0,109.62,883.76,993.38,rankings_day
+2026-12-05,voyageai/voyage-code-4-20260812,mongodb/voyage-code-4,VoyageAI by MongoDB: voyage-code-4,mongodb,139779,928859642,0,928859642,,,,,,rankings_day
+2026-12-05,perplexity/sonar-deep-research,perplexity/sonar-deep-research,Perplexity: Sonar Deep Research,perplexity,10675,19524381,60929461,80453842,2.0,8.0,39.05,487.44,526.49,rankings_day
+2026-12-05,z-ai/glm-5.3-20260816,z-ai/glm-5.3,Z.ai: GLM 5.3,z-ai,88730332,3938715462774,77791021347,4016506484121,0.0697,1.4,274528.47,108907.43,383435.9,rankings_day
+2026-12-05,perplexity/sonar-reasoning-pro,perplexity/sonar-reasoning-pro,Perplexity: Sonar Reasoning Pro,perplexity,38325,78790045,32325242,111115287,2.0,8.0,157.58,258.6,416.18,rankings_day
+2026-12-05,meta/muse-image-1.0-eval-20260824,meta/muse-image,Meta: Muse Image,meta,595929,216787268,920103498,1136890766,,,,,,rankings_day
+2026-12-05,qwen/qwen3.8-flash-20260826,qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,qwen,29329076,819411426149,47091303124,866502729273,0.15,0.47,122911.71,22132.91,145044.62,rankings_day
+2026-12-05,qwen/qwen3.5-27b-20260224,qwen/qwen3.5-27b,Qwen: Qwen3.5-27B,qwen,1595272,12146923697,1092865467,13239789164,0.26,2.6,3158.2,2841.45,5999.65,rankings_day
+2026-12-05,openai/gpt-6-astra-pro-20260903,openai/gpt-6-astra-pro,OpenAI: GPT-6 Astra Pro,openai,67688,4907540181,68808340,4976348521,10.0,50.0,49075.4,3440.42,52515.82,rankings_day
+2026-12-05,qwen/qwen-image-3-20260805,qwen/qwen-image-3,Qwen: Qwen Image 3,qwen,19495,4615615,81976125,86591740,,,,,,rankings_day
+2026-12-05,heygen/heygen-decision-1-turbo-20261112,heygen/heygen-decision-1-turbo,HeyGen: HeyGen Decision 1 Turbo,heygen,213960,1078402330,0,1078402330,,,,,,rankings_day
+2026-12-05,openai/gpt-5.4-nano-20260317,openai/gpt-5.4-nano,OpenAI: GPT-5.4 Nano,openai,10267534,40145854317,2388638680,42534492997,0.2,1.25,8029.17,2985.8,11014.97,rankings_day
+2026-12-05,openai/gpt-5-mini-2025-08-07,openai/gpt-5-mini,OpenAI: GPT-5 Mini,openai,18673765,77596833971,12529005887,90125839858,0.25,2.0,19399.21,25058.01,44457.22,rankings_day
+2026-12-05,sentence-transformers/paraphrase-minilm-l6-v2-20251117,sentence-transformers/paraphrase-minilm-l6-v2,Sentence Transformers: paraphrase-MiniLM-L6-v2,sentence-transformers,3031,518576,0,518576,,,,,,rankings_day
+2026-12-05,google/lyria-3-pro-preview-20260330,google/lyria-3-pro-preview,Google: Lyria 3 Pro Preview,google,32240,20288193,3879525,24167718,0.0,0.0,0.0,0.0,0.0,rankings_day
+2026-12-05,tencent/hy3-20260706,tencent/hy3,Tencent: Hy3,tencent,990411,15998875553,729005807,16727881360,0.0825,0.33,1319.91,240.57,1560.48,rankings_day
+2026-12-05,x-ai/grok-4.20-multi-agent-20260309,x-ai/grok-4.20-multi-agent,SpaceXSI: Grok 4.20 Multi-Agent,x-ai,14764,970053837,78139196,1048193033,1.25,2.5,1212.57,195.35,1407.92,rankings_day
+2026-12-05,bytedance-seed/seedream-5-0-pro-20260812,bytedance-seed/seedream-5-0-pro,ByteDance Seed: Seedream 5.0 Pro,bytedance-seed,43828,37427514,448855369,486282883,,,,,,rankings_day
+2026-12-05,intfloat/multilingual-e5-large-20251117,intfloat/multilingual-e5-large,Intfloat: Multilingual-E5-Large,intfloat,756645,2015562311,0,2015562311,,,,,,rankings_day
+2026-12-05,fish-audio/s1-20260729,fish-audio/s1,Fish Audio: S1,fish-audio,1059,65968,0,65968,,,,,,rankings_day
+2026-12-05,anthropic/claude-4.5-haiku-20251001,anthropic/claude-haiku-4.5,Anthropic: Claude Haiku 4.5,anthropic,23221807,97006417916,4856641585,101863059501,1.0,5.0,97006.42,24283.21,121289.63,rankings_day
+2026-12-05,x-ai/grok-4.20-20260309,x-ai/grok-4.20,SpaceXSI: Grok 4.20,x-ai,3871717,19052401082,1193571616,20245972698,1.25,2.5,23815.5,2983.93,26799.43,rankings_day
+2026-12-05,deepseek/deepseek-chat-v3.1,deepseek/deepseek-chat-v3.1,DeepSeek: DeepSeek V3.1,deepseek,14314346,45720868576,1484566290,47205434866,0.25,0.95,11430.22,1410.34,12840.56,rankings_day
+2026-12-05,fish-audio/s2.1-pro-free-20260729,fish-audio/s2.1-pro-free,Fish Audio: S2.1 Pro Free (free),fish-audio,218024,12506684,0,12506684,,,,,,rankings_day
+2026-12-05,openai/gpt-4o-mini,openai/gpt-4o-mini,OpenAI: GPT-4o-mini,openai,80504400,168811438375,9281909182,178093347557,0.15,0.6,25321.72,5569.15,30890.87,rankings_day
+2026-12-05,openai/gpt-5.1-20251113,openai/gpt-5.1,OpenAI: GPT-5.1,openai,2167883,19152607651,642166666,19794774317,1.25,10.0,23940.76,6421.67,30362.43,rankings_day
+2026-12-05,openai/gpt-4.1-2025-04-14,openai/gpt-4.1,OpenAI: GPT-4.1,openai,7965088,29230216179,1742655566,30972871745,2.0,8.0,58460.43,13941.24,72401.67,rankings_day
+2026-12-05,nvidia/nemotron-3.5-rerank-8b-20261021,nvidia/nemotron-3.5-rerank-8b,NVIDIA: Nemotron 3.5 Rerank 8B (free),nvidia,68210,1889651386,0,1889651386,,,,,,rankings_day
+2026-12-05,qwen/qwen3.8-omni-flash-20260918,qwen/qwen3.8-omni-flash,Qwen: Qwen3.8 Omni Flash,qwen,5133201,30560893509,2685259442,33246152951,0.15,0.47,4584.13,1262.07,5846.2,rankings_day
+2026-12-05,deepseek/deepseek-v3.2-exp,deepseek/deepseek-v3.2-exp,DeepSeek: DeepSeek V3.2 Exp,deepseek,1253912,9822261510,1252039385,11074300895,0.27,0.41,2652.01,513.34,3165.35,rankings_day
+2026-12-05,qwen/qwen3.7-max-20260520,qwen/qwen3.7-max,Qwen: Qwen3.7 Max,qwen,337462,4886137261,434204105,5320341366,1.475,4.425,7207.05,1921.35,9128.4,rankings_day
+2026-12-05,openai/gpt-4o-2024-11-20,openai/gpt-4o-2024-11-20,OpenAI: GPT-4o (2024-11-20),openai,394315,1071992621,41431998,1113424619,2.5,10.0,2679.98,414.32,3094.3,rankings_day
+2026-12-05,nvidia/nemotron-3.5-embed-8b-20261021,nvidia/nemotron-3.5-embed-8b,NVIDIA: Nemotron 3.5 Embed 8B (free),nvidia,197367,1291430727,0,1291430727,,,,,,rankings_day
+2026-12-05,morph/morph-v3-large,morph/morph-v3-large,Morph: Morph V3 Large,morph,5076,13405694,12605862,26011556,0.9,1.9,12.07,23.95,36.02,rankings_day
+2026-12-05,meta/muse-spark-1.2-contributor-20260805,meta/muse-spark-1.2-contributor,Meta: Muse Spark 1.2 Contributor,meta,1424576,29991067939,1049628962,31040696901,0.1,0.2,2999.11,209.93,3209.04,rankings_day
+2026-12-05,openai/gpt-4,openai/gpt-4,OpenAI: GPT-4,openai,124277,57306377,11718929,69025306,,,,,,rankings_day
+2026-12-05,sourceful/riverflow-v2.5-pro-20260605,sourceful/riverflow-v2.5-pro,Sourceful: Riverflow V2.5 Pro,sourceful,1665,637170,6951375,7588545,,,,,,rankings_day
+2026-12-05,qwen/qwen3.8-27b-20260814,qwen/qwen3.8-27b,Qwen: Qwen3.8 27B,qwen,36899998,617616000576,23910116660,641526117236,0.06,1.96,37056.96,46863.83,83920.79,rankings_day
+2026-12-05,sakana/namazu-20260811,sakana/sakana-namazu,Sakana: Sakana Namazu,sakana,4215,10584215,3733761,14317976,1.9,6.0,20.11,22.4,42.51,rankings_day
+2026-12-05,mistralai/voxtral-mini-transcribe-3-0-20261020,mistralai/voxtral-mini-transcribe-3-0,Mistral: Voxtral Mini Transcribe 3,mistralai,287534,3999047,10971636,14970683,,,,,,rankings_day
+2026-12-05,upstage/solar-pro-4-contributor-20261125,upstage/solar-pro-4-contributor,Upstage: Solar Pro 4 Contributor,upstage,115387,3626684009,56664003,3683348012,0.09,0.36,326.4,20.4,346.8,rankings_day
+2026-12-05,recraft/recraft-v4.1-vector-20260514,recraft/recraft-v4.1-vector,Recraft: Recraft V4.1 Vector,recraft,3795,744583,16670775,17415358,,,,,,rankings_day
+2026-12-05,mistralai/mistral-nemo,mistralai/mistral-nemo,Mistral: Mistral Nemo,mistralai,154452709,355439295362,18388924853,373828220215,0.029,0.03,10307.74,551.67,10859.41,rankings_day
+2026-12-05,morph/morph-v3-fast,morph/morph-v3-fast,Morph: Morph V3 Fast,morph,5977,24150799,36534598,60685397,0.8,1.2,19.32,43.84,63.16,rankings_day
+2026-12-05,undi95/remm-slerp-l2-13b,undi95/remm-slerp-l2-13b,ReMM SLERP 13B,undi95,49074,101360063,6155636,107515699,,,,,,rankings_day
+2026-12-05,jaredpalmer/kev-4b-20260924,jaredpalmer/kev-4b,Jared Palmer: Kev 4B,jaredpalmer,457069,454572123,113683993,568256116,,,,,,rankings_day
+2026-12-05,openai/gpt-oss-20b,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,openai,272332437,105281339772,27952996014,133234335786,0.03,0.13,3158.44,3633.89,6792.33,rankings_day
+2026-12-05,mistralai/pixtral-large-2502,mistralai/pixtral-large-2502,Mistral: Pixtral Large 2502,mistralai,25374,55267582,5602862,60870444,2.0,6.0,110.54,33.62,144.16,rankings_day
+2026-12-05,minimax/minimax-m3-20260531,minimax/minimax-m3,MiniMax: MiniMax M3,minimax,8146228,356853907904,4666277830,361520185734,0.3,1.2,107056.17,5599.53,112655.7,rankings_day
+2026-12-05,fish-audio/drama-3-20261013,fish-audio/drama-3,Fish Audio: Drama 3,fish-audio,692016,25055449,0,25055449,,,,,,rankings_day
+2026-12-05,openai/gpt-4o-mini-2024-07-18,openai/gpt-4o-mini-2024-07-18,OpenAI: GPT-4o-mini (2024-07-18),openai,3411176,10001187875,349164374,10350352249,0.15,0.6,1500.18,209.5,1709.68,rankings_day
+2026-12-05,qwen/qwen3.5-plus-20260216,qwen/qwen3.5-plus-02-15,Qwen: Qwen3.5 Plus 2026-02-15,qwen,230035,1570411975,289042841,1859454816,0.26,1.56,408.31,450.91,859.22,rankings_day
+2026-12-05,typesafe/jev-1.13-20260917,typesafe/jev-1.13,TypeSafe: Jev 1.13,typesafe,885768099,2730642491771,197487124725,2928129616496,,,,,,rankings_day
+2026-12-05,z-ai/glm-4.5,z-ai/glm-4.5,Z.ai: GLM 4.5,z-ai,134552,1674391625,244754480,1919146105,0.6,2.2,1004.63,538.46,1543.09,rankings_day
+2026-12-05,x-ai/grok-4.6-20260810,x-ai/grok-4.6,SpaceXSI: Grok 4.6,x-ai,1088603,35935171360,1963312766,37898484126,2.0,6.0,71870.34,11779.88,83650.22,rankings_day
+2026-12-05,inclusionai/lingsante-3.1-air-vl-20261126,inclusionai/lingsante-3.1-air-vl,inclusionAI: LingSante 3.1 Air VL,inclusionai,251112,1795351368,458705124,2254056492,0.06,0.18,107.72,82.57,190.29,rankings_day
+2026-12-05,openai/gpt-6.1-terra-pro-20261026,openai/gpt-6.1-terra-pro,OpenAI: GPT-6.1 Terra Pro,openai,184343,13048877049,185525532,13234402581,1.0,5.0,13048.88,927.63,13976.51,rankings_day
+2026-12-05,qwen/qwen3-30b-a3b-instruct-2507,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,qwen,9181500,15912452806,3044383616,18956836422,0.1,0.3,1591.25,913.32,2504.57,rankings_day
+2026-12-05,microsoft/mai-image-2.6-flash-20260904,microsoft/mai-image-2.6-flash,Microsoft AI: MAI-Image-2.6 Flash,microsoft,19892,12094534,19220427,31314961,,,,,,rankings_day
+2026-12-05,meta-llama/llama-3.1-70b-instruct,meta-llama/llama-3.1-70b-instruct,Meta: Llama 3.1 70B Instruct,meta-llama,1124151,778515910,74090500,852606410,0.72,0.72,560.53,53.35,613.88,rankings_day
+2026-12-05,thinkingmachines/inkling-2-mini-20261120,thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,thinkingmachines,11692625,450080458536,11218766251,461299224787,0.06,0.24,27004.83,2692.5,29697.33,rankings_day
+2026-12-05,amazon/nova-2-lite-v1,amazon/nova-2-lite-v1,Amazon: Nova 2 Lite,amazon,430273,1014177887,83833790,1098011677,0.33,2.75,334.68,230.54,565.22,rankings_day
+2026-12-05,recraft/recraft-v4-vector-20260514,recraft/recraft-v4-vector,Recraft: Recraft V4 Vector,recraft,538,856965,2283725,3140690,,,,,,rankings_day
+2026-12-05,cloudflare/clef,cloudflare/clef,Cloudflare: Clef,cloudflare,3962898,6919445280,0,6919445280,,,,,,rankings_day
+2026-12-05,microsoft/microsoft-decision-1-20261009,microsoft/microsoft-decision-1,Microsoft: Microsoft-Decision-1,microsoft,7161576,42621619948,31643392,42653263340,,,,,,rankings_day
+2026-12-05,sao10k/l3-lunaris-8b,sao10k/l3-lunaris-8b,Sao10K: Llama 3 8B Lunaris,sao10k,1583300,3450508139,304455867,3754964006,0.04,0.05,138.02,15.22,153.24,rankings_day
+2026-12-05,black-forest-labs/flux-3-image-20261001,black-forest-labs/flux-3-image,Black Forest Labs: FLUX 3 Image,black-forest-labs,25412,6933998,106095100,113029098,,,,,,rankings_day
+2026-12-05,perplexity/pplx-embed-v2-context-9b-20261120,perplexity/pplx-embed-v2-context-9b,Perplexity: Embed V2 Context 9B,perplexity,2304266,1793120476,0,1793120476,,,,,,rankings_day
+2026-12-05,z-ai/glm-5.3-flashx-20260918,z-ai/glm-5.3-flashx,Z.ai: GLM 5.3 FlashX,z-ai,1616751,59456913361,1104293576,60561206937,0.37,1.25,21999.06,1380.37,23379.43,rankings_day
+2026-12-05,tencent/hy-mt2-7b-20260521,tencent/hy-mt2-7b,Tencent: Hy-MT2-7B,tencent,355772,77549666,15094395,92644061,0.074,0.295,5.74,4.45,10.19,rankings_day
+2026-12-05,openai/gpt-audio,openai/gpt-audio,OpenAI: GPT Audio,openai,250244,96348329,40844733,137193062,2.5,10.0,240.87,408.45,649.32,rankings_day
+2026-12-05,baidu/ernie-light-dt-1.0-intl-20261110,baidu/ernie-light-dt-1.0-intl,Baidu: ERNIE-Light-DT-1.0,baidu,27911,574595412,18258587,592853999,1.13,3.94,649.29,71.94,721.23,rankings_day
+2026-12-05,qwen/qwen3.6-plus-04-02,qwen/qwen3.6-plus,Qwen: Qwen3.6 Plus,qwen,1128700,8804787682,507535926,9312323608,0.325,1.95,2861.56,989.7,3851.26,rankings_day
+2026-12-05,openai/gpt-audio-mini,openai/gpt-audio-mini,OpenAI: GPT Audio Mini,openai,620111,348922296,123744489,472666785,0.6,2.4,209.35,296.99,506.34,rankings_day
+2026-12-05,minimax/minimax-m2.7-20260318,minimax/minimax-m2.7,MiniMax: MiniMax M2.7,minimax,473541,3385704832,387195233,3772900065,0.6,1.8,2031.42,696.95,2728.37,rankings_day
+2026-12-05,tencent/hy4-20261104,tencent/hy4,Tencent: Hy4,tencent,11520470,1165435376547,24316464525,1189751841072,0.834,2.501,971973.1,60815.48,1032788.58,rankings_day
+2026-12-05,amazon/nova-lite-v1,amazon/nova-lite-v1,Amazon: Nova Lite 1.0,amazon,412091,545494311,60095512,605589823,0.06,0.24,32.73,14.42,47.15,rankings_day
+2026-12-05,krea/krea-2-medium-turbo-20260720,krea/krea-2-medium-turbo,Krea: Krea 2 Medium Turbo,krea,9706,2140648,40522550,42663198,,,,,,rankings_day
+2026-12-05,aion-labs/aion-rp-llama-3.1-8b,aion-labs/aion-rp-llama-3.1-8b,AionLabs: Aion-RP 1.0 (8B),aion-labs,18052,7606272,1840165,9446437,0.8,1.6,6.09,2.94,9.03,rankings_day
+2026-12-05,amazon/nova-micro-v1,amazon/nova-micro-v1,Amazon: Nova Micro 1.0,amazon,6910459,12094093965,872165321,12966259286,0.035,0.14,423.29,122.1,545.39,rankings_day
+2026-12-05,qwen/qwen3-embedding-4b,qwen/qwen3-embedding-4b,Qwen: Qwen3 Embedding 4B,qwen,8785554,12571324208,0,12571324208,,,,,,rankings_day
+2026-12-05,qwen/qwen3.5-397b-a17b-20260216,qwen/qwen3.5-397b-a17b,Qwen: Qwen3.5 397B A17B,qwen,5091868,32670370766,4263091019,36933461785,0.5,3.6,16335.19,15347.13,31682.32,rankings_day
+2026-12-05,deepseek/deepseek-v4-flash-vision-exp-20260821,deepseek/deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash Vision Exp,deepseek,1016816,41401072312,973323040,42374395352,0.2156,0.6468,8926.07,629.55,9555.62,rankings_day
+2026-12-05,z-ai/glm-5-20260211,z-ai/glm-5,Z.ai: GLM 5,z-ai,1577682,28983071145,1672086379,30655157524,1.0,3.2,28983.07,5350.68,34333.75,rankings_day
+2026-12-05,z-ai/glm-5.1-20260406,z-ai/glm-5.1,Z.ai: GLM 5.1,z-ai,841731,11340381544,1018626312,12359007856,1.4,4.4,15876.53,4481.96,20358.49,rankings_day
+2026-12-05,deepseek/deepseek-v4-pro-20260423,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,22389466,502121476957,18844748898,520966225855,0.89,1.5069,446888.11,28397.15,475285.26,rankings_day
+2026-12-05,voyageai/voyage-multimodal-3.5-20260727,mongodb/voyage-multimodal-3.5,VoyageAI by MongoDB: voyage-multimodal-3.5,mongodb,2996888,981894211,0,981894211,,,,,,rankings_day
+2026-12-05,openai/gpt-5.4-pro-20260305,openai/gpt-5.4-pro,OpenAI: GPT-5.4 Pro,openai,7534,5498491,1027208,6525699,30.0,180.0,164.95,184.9,349.85,rankings_day
+2026-12-05,qwen/qwen-image-2.1-turbo-20261016,qwen/qwen-image-2.1-turbo,Qwen: Qwen Image 2.1 Turbo,qwen,35118,19002292,147728200,166730492,,,,,,rankings_day
+2026-12-05,google/gemini-embedding-2-preview,google/gemini-embedding-2-preview,Google: Gemini Embedding 2 Preview,google,3561341,2296893144,0,2296893144,,,,,,rankings_day
+2026-12-05,elevenlabs/eleven-v4-20260930,elevenlabs/eleven-v4,ElevenLabs: Eleven v4,elevenlabs,746494,21795784,0,21795784,,,,,,rankings_day
+2026-12-05,qwen/qwen3-vl-8b-instruct,qwen/qwen3-vl-8b-instruct,Qwen: Qwen3 VL 8B Instruct,qwen,2181715,5200898988,273573493,5474472481,0.25,0.75,1300.22,205.18,1505.4,rankings_day
+2026-12-05,recraft/recraft-v4.1-20260514,recraft/recraft-v4.1,Recraft: Recraft V4.1,recraft,6686,1106492,28185425,29291917,,,,,,rankings_day
+2026-12-05,perplexity/pplx-embed-v1-0.6B,perplexity/pplx-embed-v1-0.6b,Perplexity: Embed V1 0.6B,perplexity,8791962,9860436157,0,9860436157,,,,,,rankings_day
+2026-12-05,particle-ai/particle-1-20261027,particle-ai/particle-1,Particle AI: Particle-1,particle-ai,5996783,472982824571,6882518491,479865343062,0.07,0.5,33108.8,3441.26,36550.06,rankings_day
+2026-12-05,google/gemini-embedding-001,google/gemini-embedding-001,Google: Gemini Embedding 001 (batch),google,45275985,16406798086,0,16406798086,,,,,,rankings_day
+2026-12-05,cohere/embed-5-pro-20261029,cohere/embed-5-pro,Cohere: Embed 5 Pro,cohere,483394,1129282375,0,1129282375,,,,,,rankings_day
+2026-12-05,nace-ai/drex-max-finance-20261110,nace-ai/drex-max-finance,Nace.AI: Drex Max Finance,nace-ai,443841,1248967754,305163150,1554130904,,,,,,rankings_day
+2026-12-05,cohere/command-a-03-2025,cohere/command-a,Cohere: Command A,cohere,38952,36922452,4630707,41553159,2.5,10.0,92.31,46.31,138.62,rankings_day
+2026-12-05,z-ai/glm-5.3-prime-20260921,z-ai/glm-5.3-prime,Z.ai: GLM 5.3 Prime,z-ai,556213,24065940643,370553077,24436493720,1.68,5.28,40430.78,1956.52,42387.3,rankings_day
+2026-12-05,mistralai/devstral-2512,mistralai/devstral-2512,Mistral: Devstral 2 2512,mistralai,90915,1792257385,25318536,1817575921,,,,,,rankings_day
+2026-12-05,z-ai/glm-5v-turbo-20260401,z-ai/glm-5v-turbo,Z.ai: GLM 5V Turbo,z-ai,65197,668690748,60896225,729586973,1.2,4.0,802.43,243.58,1046.01,rankings_day
+2026-12-05,tencent/hy-world-2.1-panorama-20261112,tencent/hy-world-2.1-panorama,Tencent: HY-World 2.1 Panorama,tencent,200,43082,96250000,96293082,,,,,,rankings_day
+2026-12-05,anthropic/claude-5-fable-20260609,anthropic/claude-fable-5,Anthropic: Claude Fable 5,anthropic,400975,13247020065,273519978,13520540043,10.0,50.0,132470.2,13676.0,146146.2,rankings_day
+2026-12-05,mistralai/codestral-2508,mistralai/codestral-2508,Mistral: Codestral 2508,mistralai,142481,566094699,37701418,603796117,0.3,0.9,169.83,33.93,203.76,rankings_day
+2026-12-05,hexgrad/kokoro-82m,hexgrad/kokoro-82m,hexgrad: Kokoro 82M,hexgrad,1065144,36617455,0,36617455,,,,,,rankings_day
+2026-12-05,z-ai/glm-4.5v,z-ai/glm-4.5v,Z.ai: GLM 4.5V,z-ai,33843,71014003,10059594,81073597,0.6,1.8,42.61,18.11,60.72,rankings_day
+2026-12-05,openai/gpt-5-image,openai/gpt-5-image,OpenAI: GPT-5 Image,openai,6140,7693143,2609458,10302601,10.0,10.0,76.93,26.09,103.02,rankings_day
+2026-12-05,mistralai/voxtral-mini-tts-2603,mistralai/voxtral-mini-tts-2603,Mistral: Voxtral Mini TTS,mistralai,14647,464639,0,464639,,,,,,rankings_day
+2026-12-05,anthracite-org/magnum-v4-72b,anthracite-org/magnum-v4-72b,Magnum v4 72B,anthracite-org,44092,129581199,7937083,137518282,,,,,,rankings_day
+2026-12-05,elorian/glimpse-20261016,elorian/glimpse,Elorian: Glimpse,elorian,58662,172708353,76015776,248724129,0.6,3.0,103.63,228.05,331.68,rankings_day
+2026-12-05,recraft/recraft-v4-styles-20260826,recraft/recraft-v4-styles,Recraft: Recraft V4 Styles,recraft,997,638955,4183350,4822305,,,,,,rankings_day
+2026-12-05,upstage/solar-decide-20260928,upstage/solar-decide,Upstage: Solar Decide,upstage,216599,846910858,468157,847379015,,,,,,rankings_day
+2026-12-05,recraft/recraft-v4.1-utility-pro-20260514,recraft/recraft-v4.1-utility-pro,Recraft: Recraft V4.1 Utility Pro,recraft,236,75842,985300,1061142,,,,,,rankings_day
+2026-12-05,canopylabs/orpheus-3b-0.1-ft,canopylabs/orpheus-3b-0.1-ft,Canopy Labs: Orpheus 3B,canopylabs,4770,97648,0,97648,,,,,,rankings_day
+2026-12-05,qwen/qwen3.8-max-prime-20260923,qwen/qwen3.8-max-prime,Qwen: Qwen3.8 Max Prime,qwen,175819,4605861632,259927168,4865788800,4.0,12.0,18423.45,3119.13,21542.58,rankings_day
+2026-12-05,thenlper/gte-large-20251117,thenlper/gte-large,Thenlper: GTE-Large,thenlper,11405,5154276,0,5154276,,,,,,rankings_day
+2026-12-05,elevenlabs/eleven-v3-20260930,elevenlabs/eleven-v3,ElevenLabs: Eleven v3,elevenlabs,158488,4517612,0,4517612,,,,,,rankings_day
+2026-12-05,mistralai/voxtral-mini-transcribe-2602,mistralai/voxtral-mini-transcribe,Mistral: Voxtral Mini Transcribe,mistralai,544961,3360747,37399914,40760661,,,,,,rankings_day
+2026-12-05,heygen/heygen-decision-1-20261112,heygen/heygen-decision-1,HeyGen: HeyGen Decision 1,heygen,460947,3352367319,0,3352367319,,,,,,rankings_day
+2026-12-05,qwen/qwen3-30b-a3b-04-28,qwen/qwen3-30b-a3b,Qwen: Qwen3 30B A3B,qwen,847706,1858448311,473369561,2331817872,0.12,0.5,223.01,236.68,459.69,rankings_day
+2026-12-05,google/gemini-omni-1.2-flash-20261105,google/gemini-omni-1.2-flash,Google: Gemini Omni 1.2 Flash,google,30425,25833882,24631779,50465661,1.5,9.0,38.75,221.69,260.44,rankings_day
+2026-12-05,qwen/qwen3.6-35b-a3b-20260415,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,qwen,39768967,360730159650,12342154655,373072314305,0.113,0.85,40762.51,10490.83,51253.34,rankings_day
+2026-12-05,sesame/csm-1b,sesame/csm-1b,Sesame: CSM 1B,sesame,911,16138,0,16138,,,,,,rankings_day
+2026-12-05,recraft/recraft-v4-pro-vector-20260514,recraft/recraft-v4-pro-vector,Recraft: Recraft V4 Pro Vector,recraft,255,55208,1064625,1119833,,,,,,rankings_day
+2026-12-05,ibm-granite/granite-4.2-8b-20260831,ibm-granite/granite-4.2-8b,IBM: Granite 4.2 8B,ibm-granite,1256727,6498714151,922553021,7421267172,0.06,0.15,389.92,138.38,528.3,rankings_day
+2026-12-05,minimax/minimax-m2.5-20260211,minimax/minimax-m2.5,MiniMax: MiniMax M2.5,minimax,392718,3444883056,133747932,3578630988,0.3,1.2,1033.46,160.5,1193.96,rankings_day
+2026-12-05,google/gemini-nano-banana-2.1-20261006,google/gemini-nano-banana-2.1,Google: Nano Banana 2.1,google,1425572,2507431864,2978691818,5486123682,1.5,7.5,3761.15,22340.19,26101.34,rankings_day
+2026-12-05,nace-ai/drex-v2.0-20261009,nace-ai/drex-v2.0,Nace.AI: Drex v2.0,nace-ai,1626913,1682994435,414787181,2097781616,,,,,,rankings_day
+2026-12-05,writer/palmyra-x5-20250428,writer/palmyra-x5,Writer: Palmyra X5,writer,14062,25042213,8512724,33554937,0.6,6.0,15.03,51.08,66.11,rankings_day
+2026-12-05,assemblyai/assemblyai-tts-1-20261028,assemblyai/assemblyai-tts-1,AssemblyAI: TTS 1,assemblyai,2656,80063,0,80063,,,,,,rankings_day
+2026-12-05,openai/gpt-4.1-nano-2025-04-14,openai/gpt-4.1-nano,OpenAI: GPT-4.1 Nano,openai,7614280,14110546738,974153332,15084700070,0.1,0.4,1411.05,389.66,1800.71,rankings_day
+2026-12-05,qwen/qwen-image-3-pro-20260805,qwen/qwen-image-3-pro,Qwen: Qwen Image 3 Pro,qwen,10163,3170670,43298925,46469595,,,,,,rankings_day
+2026-12-05,google/gemini-4-carbon-20261110,google/gemini-4-carbon,Google: Gemini 4 Carbon,google,11015129,726071421924,17686956824,743758378748,4.0,20.0,2904285.69,353739.14,3258024.83,rankings_day
+2026-12-05,elevenlabs/eleven-flash-v2-20260930,elevenlabs/eleven-flash-v2,ElevenLabs: Eleven Flash v2,elevenlabs,1300,16027,0,16027,,,,,,rankings_day
+2026-12-05,scaledown/summarize-20260928,scaledown/summarize,ScaleDown: Summarize,scaledown,4694464,16514103554,421305853,16935409407,0.04,0.0,660.56,0.0,660.56,rankings_day
+2026-12-05,mancer/weaver,mancer/weaver,Mancer: Weaver (alpha),mancer,6472,6210332,1670256,7880588,,,,,,rankings_day
+2026-12-05,bytedance-seed/seed-audio-1-0-20260630,bytedance-seed/seed-audio-1-0,ByteDance Seed: Seed Audio 1.0,bytedance-seed,17355,1382210,0,1382210,,,,,,rankings_day
+2026-12-05,sentence-transformers/all-minilm-l12-v2-20251117,sentence-transformers/all-minilm-l12-v2,Sentence Transformers: all-MiniLM-L12-v2,sentence-transformers,232619,108526702,0,108526702,,,,,,rankings_day
+2026-12-05,voyageai/voyage-4-20260727,mongodb/voyage-4,VoyageAI by MongoDB: voyage-4,mongodb,3758473,4499039190,0,4499039190,,,,,,rankings_day
+2026-12-05,thedrummer/unslopnemo-12b,thedrummer/unslopnemo-12b,TheDrummer: UnslopNemo 12B,thedrummer,105602,272812534,27686981,300499515,0.4,0.4,109.13,11.07,120.2,rankings_day
+2026-12-05,nace-ai/drex-max-20261016,nace-ai/drex-max,Nace.AI: Drex Max,nace-ai,3008784,6275243108,1675026781,7950269889,,,,,,rankings_day
+2026-12-05,rekaai/reka-flash-3,rekaai/reka-flash-3,Reka Flash 3,rekaai,9249,7988692,18152544,26141236,0.1,0.2,0.8,3.63,4.43,rankings_day
+2026-12-05,mistralai/voxtral-small-transcribe-3-0-20261020,mistralai/voxtral-small-transcribe-3-0,Mistral: Voxtral Small Transcribe 3,mistralai,410856,4436763,20885856,25322619,,,,,,rankings_day
+2026-12-05,prism-ml/ternary-bonsai-2-27b-20260918,prism-ml/ternary-bonsai-2-27b,PrismML: Ternary Bonsai 2 27B,prism-ml,69070,149272028,19636810,168908838,0.075,0.5,11.2,9.82,21.02,rankings_day
+2026-12-05,liquid/d1.2-ultra-20261116,liquid/d1.2-ultra,LiquidAI: d1.2-ultra,liquid,23686144,39735510057,0,39735510057,,,,,,rankings_day
+2026-12-05,openai/gpt-5.6-terra-pro-20260709,openai/gpt-5.6-terra-pro,OpenAI: GPT-5.6 Terra Pro,openai,84275,1273226418,63069521,1336295939,2.0,12.0,2546.45,756.83,3303.28,rankings_day
+2026-12-05,respan/span-01-lite-20260925,respan/span-01-lite,Respan: Span-01 Lite,respan,1039851,2717088014,0,2717088014,,,,,,rankings_day
+2026-12-05,cohere/embed-5-fast-20261029,cohere/embed-5-fast,Cohere: Embed 5 Fast,cohere,468711,332011600,0,332011600,,,,,,rankings_day
+2026-12-05,mistralai/mistral-small-3.1-24b-instruct-2503,mistralai/mistral-small-3.1-24b-instruct,Mistral: Mistral Small 3.1 24B,mistralai,177284,150828315,22869788,173698103,0.351,0.555,52.94,12.69,65.63,rankings_day
+2026-12-05,google/gemini-3-pro-image-20260528,google/gemini-3-pro-image,Google: Nano Banana Pro (Gemini 3 Pro Image),google,384194,508668925,538703818,1047372743,2.0,12.0,1017.34,6464.45,7481.79,rankings_day
+2026-12-05,mistralai/mistral-large-2407,mistralai/mistral-large-2407,Mistral Large 2407,mistralai,18629,211867948,25437668,237305616,,,,,,rankings_day
+2026-12-05,elevenlabs/eleven-turbo-v2-20260930,elevenlabs/eleven-turbo-v2,ElevenLabs: Eleven Turbo v2,elevenlabs,1002,16835,0,16835,,,,,,rankings_day
+2026-12-05,qwen/qwen3-tts-1.7b,qwen/qwen3-tts-1.7b,Qwen: Qwen3 TTS 1.7B,qwen,19537,392171,0,392171,,,,,,rankings_day
+2026-12-05,perplexity/pplx-embed-v1-4B,perplexity/pplx-embed-v1-4b,Perplexity: Embed V1 4B,perplexity,2018319,2113004208,0,2113004208,,,,,,rankings_day
+2026-12-05,sakana/fugu-ultra-20260615,sakana/fugu-ultra,Sakana: Fugu Ultra,sakana,4118,64728127,2056064,66784191,5.0,30.0,323.64,61.68,385.32,rankings_day
+2026-12-05,relace/relace-search-20251208,relace/relace-search,Relace: Relace Search,relace,5426,4473535,329866,4803401,1.0,3.0,4.47,0.99,5.46,rankings_day
+2026-12-05,xiaomi/mimo-v2.6-pro-ultraspeed-20260921,xiaomi/mimo-v2.6-pro-ultraspeed,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,xiaomi,85050,6577687848,94687545,6672375393,4.35,8.7,28612.94,823.78,29436.72,rankings_day
+2026-12-05,cohere/command-r-plus-08-2024,cohere/command-r-plus-08-2024,Cohere: Command R+ (08-2024),cohere,12293,8407914,2999716,11407630,2.5,10.0,21.02,30.0,51.02,rankings_day
+2026-12-05,tencent/hy4-flash-20261116,tencent/hy4-flash,Tencent: Hy4 flash,tencent,125774018,12059795214617,90420587700,12150215802317,0.07,0.281,844185.67,25408.19,869593.86,rankings_day
+2026-12-05,elevenlabs/eleven-flash-v2.5-20260930,elevenlabs/eleven-flash-v2.5,ElevenLabs: Eleven Flash v2.5,elevenlabs,522723,5891934,0,5891934,,,,,,rankings_day
+2026-12-05,bytedance/ui-tars-1.5-7b,bytedance/ui-tars-1.5-7b,ByteDance: UI-TARS 7B ,bytedance,68737,119498234,2256045,121754279,0.1,0.2,11.95,0.45,12.4,rankings_day
+2026-12-05,krea/k3-edit-20260914,krea/k3-edit,Krea: K3 Edit,krea,11644,3240434,48613700,51854134,,,,,,rankings_day
+2026-12-05,sakana/fugu-max-20260911,sakana/fugu-max,Sakana: Fugu Max,sakana,11476,318334882,8954900,327289782,2.0,6.0,636.67,53.73,690.4,rankings_day
+2026-12-05,google/gemini-omni-1.1-flash-20260911,google/gemini-omni-1.1-flash,Google: Gemini Omni 1.1 Flash,google,5143,3361332,2807091,6168423,1.5,9.0,5.04,25.26,30.3,rankings_day
+2026-12-05,amazon/titan-embed-image-v1-20261026,amazon/titan-embed-image-v1,Amazon: Titan Multimodal Embeddings G1,amazon,56555,176622,0,176622,,,,,,rankings_day
+2026-12-05,relace/relace-apply-3,relace/relace-apply-3,Relace: Relace Apply 3,relace,850,4225478,3691812,7917290,0.85,1.25,3.59,4.61,8.2,rankings_day
+2026-12-05,z-ai/glm-4.6-20251208,z-ai/glm-4.6v,Z.ai: GLM 4.6V,z-ai,503955,1341358960,143850772,1485209732,0.3,0.9,402.41,129.47,531.88,rankings_day
+2026-12-05,radixark/daisyrose-27b-20261120,radixark/daisyrose-27b,RadixArk: DaisyRose 27B,radixark,74412,1829071162,96742012,1925813174,0.15,1.875,274.36,181.39,455.75,rankings_day
+2026-12-05,tencent/hy-mt2-30b-a3b-20260521,tencent/hy-mt2-30b-a3b,Tencent: Hy-MT2-30B-A3B,tencent,582649,183104951,59056994,242161945,0.074,0.295,13.55,17.42,30.97,rankings_day
+2026-12-05,perceptron/perceptron-mk1.5-20260925,perceptron/perceptron-mk1.5,Perceptron: Perceptron Mk1.5,perceptron,138253,181254752,21634968,202889720,0.15,1.5,27.19,32.45,59.64,rankings_day
+2026-12-05,qwen/qwen3-reranker-0.6b,qwen/qwen3-reranker-0.6b,Qwen3 Reranker 0.6B,qwen,59679,482581751,0,482581751,,,,,,rankings_day
+2026-12-05,anthropic/claude-4.5-opus-20251124,anthropic/claude-opus-4.5,Anthropic: Claude Opus 4.5,anthropic,1712586,15081127089,510962532,15592089621,5.0,25.0,75405.64,12774.06,88179.7,rankings_day
+2026-12-05,mistralai/mixtral-8x22b-instruct,mistralai/mixtral-8x22b-instruct,Mistral: Mixtral 8x22B Instruct,mistralai,41215,112439223,12178444,124617667,,,,,,rankings_day
+2026-12-05,baai/bge-large-en-v1.5-20251117,baai/bge-large-en-v1.5,BAAI: bge-large-en-v1.5,baai,133663,94354603,0,94354603,,,,,,rankings_day
+2026-12-05,perplexity/pplx-decider-flash-v1.3-20261112,perplexity/pplx-decider-flash-v1.3,Perplexity: Decider Flash V1.3 (free),perplexity,8392563,14278235918,43730611,14321966529,,,,,,rankings_day
+2026-12-05,inference-net/schematron-v2-small-20260902,inference-net/schematron-v2-small,Inference.net: Schematron V2 Small,inference-net,16993,32322068,5215640,37537708,0.05,0.23,1.62,1.2,2.82,rankings_day
+2026-12-05,respan/span-01-20260925,respan/span-01,Respan: Span-01,respan,24610,30679886,0,30679886,,,,,,rankings_day
+2026-12-05,bytedance-seed/seed-2-1-turbo-20260810,bytedance-seed/seed-2-1-turbo,ByteDance Seed: Seed 2.1 Turbo,bytedance-seed,159834,2289972918,206779605,2496752523,0.5,2.5,1144.99,516.95,1661.94,rankings_day
+2026-12-05,baseten/joey-1-20261029,baseten/joey-1,Baseten: Joey 1,baseten,1502197,1695796393,4805319,1700601712,,,,,,rankings_day
+2026-12-05,openai/gpt-3.5-turbo-0613,openai/gpt-3.5-turbo-0613,OpenAI: GPT-3.5 Turbo (older v0613),openai,92780,37956655,20864245,58820900,,,,,,rankings_day
+2026-12-05,bytedance-seed/seed-2.0-lite-20260309,bytedance-seed/seed-2.0-lite,ByteDance Seed: Seed-2.0-Lite,bytedance-seed,325875,4521203163,241315501,4762518664,0.25,2.0,1130.3,482.63,1612.93,rankings_day
+2026-12-05,nace-ai/drex-v1.5-20261009,nace-ai/drex-v1.5,Nace.AI: Drex v1.5,nace-ai,303886,571897259,93247985,665145244,,,,,,rankings_day
+2026-12-05,scaledown/classify-1-20260928,scaledown/classify-1,ScaleDown: Classify-1,scaledown,284001,992881765,528643,993410408,,,,,,rankings_day
+2026-12-05,scaledown/extract-20260928,scaledown/extract,ScaleDown: Extract,scaledown,289666,706661039,82690758,789351797,0.04,0.0,28.27,0.0,28.27,rankings_day
+2026-12-05,heygen/heygen-avatar-6-20261117,heygen/heygen-avatar-6,HeyGen: Avatar 6,heygen,2738,0,0,0,,,,,,rankings_day
+2026-12-05,fish-audio/transcribe-1-20260729,fish-audio/transcribe-1,Fish Audio: Transcribe 1,fish-audio,29060,0,0,0,,,,,,rankings_day
+2026-12-05,x-ai/grok-imagine-video-20260512,x-ai/grok-imagine-video,SpaceXSI: Grok Imagine Video,x-ai,8162,0,0,0,,,,,,rankings_day
+2026-12-05,fish-audio/transcribe-1-pro-20260924,fish-audio/transcribe-1-pro,Fish Audio: Transcribe 1 Pro,fish-audio,44314,0,0,0,,,,,,rankings_day
+2026-12-05,openai/whisper-1,openai/whisper-1,OpenAI: Whisper 1,openai,688608,0,0,0,,,,,,rankings_day
+2026-12-05,google/veo-3.1-fast-20260320,google/veo-3.1-fast,Google: Veo 3.1 Fast,google,30489,0,0,0,,,,,,rankings_day
+2026-12-05,google/veo-3.1-lite-20260331,google/veo-3.1-lite,Google: Veo 3.1 Lite,google,59304,0,0,0,,,,,,rankings_day
+2026-12-05,cohere/rerank-4-fast,cohere/rerank-4-fast,Cohere: Rerank 4 Fast,cohere,363124,0,0,0,,,,,,rankings_day
+2026-12-05,minimax/hailuo-03-20260730,minimax/hailuo-3,MiniMax: H3,minimax,2484,0,0,0,,,,,,rankings_day
+2026-12-05,alibaba/happyhorse-1.0-20260624,alibaba/happyhorse-1.0,Alibaba: HappyHorse 1.0,alibaba,155,0,0,0,,,,,,rankings_day
+2026-12-05,alibaba/wan-3.0-prime-20260827,alibaba/wan-3.0-prime,Alibaba: Wan 3.0 Prime,alibaba,8202,0,0,0,,,,,,rankings_day
+2026-12-05,minimax/hailuo-2.3-20260420,minimax/hailuo-2.3,MiniMax: Hailuo 2.3,minimax,73,0,0,0,,,,,,rankings_day
+2026-12-05,bytedance/seedance-2.5-flash-20261115,bytedance/seedance-2.5-flash,ByteDance: Seedance 2.5 Flash,bytedance,10481,0,0,0,,,,,,rankings_day
+2026-12-05,black-forest-labs/flux-3-video-20260804,black-forest-labs/flux-3-video,Black Forest Labs: FLUX 3 Video,black-forest-labs,1126,0,0,0,,,,,,rankings_day
+2026-12-05,heygen/heygen-video-1-20260930,heygen/heygen-video-1,HeyGen: HeyGen Video,heygen,48799,0,0,0,,,,,,rankings_day
+2026-12-05,bytedance/seedance-2.0-fast-20260414,bytedance/seedance-2.0-fast,ByteDance: Seedance 2.0 Fast,bytedance,15951,0,0,0,,,,,,rankings_day
+2026-12-05,x-ai/grok-imagine-video-1.5-20260719,x-ai/grok-imagine-video-1.5,SpaceXSI: Grok Imagine Video 1.5,x-ai,13417,0,0,0,,,,,,rankings_day
+2026-12-05,microsoft/mai-transcribe-2.5-20261203,microsoft/mai-transcribe-2.5,Microsoft AI: MAI-Transcribe 2.5,microsoft,460116,0,0,0,,,,,,rankings_day
+2026-12-05,cohere/rerank-v3.5,cohere/rerank-v3.5,Cohere: Rerank v3.5,cohere,1036916,0,0,0,,,,,,rankings_day
+2026-12-05,alibaba/happyhorse-1.1-20260624,alibaba/happyhorse-1.1,Alibaba: HappyHorse 1.1,alibaba,1204,0,0,0,,,,,,rankings_day
+2026-12-05,meta/muse-voice-transcribe-1.0-20260903,meta/muse-voice-transcribe-1.0,Meta: Muse Voice Transcribe 1.0,meta,39412,0,0,0,,,,,,rankings_day
+2026-12-05,qwen/qwen3-asr-1.7b-20260813,qwen/qwen3-asr-1.7b,Qwen: Qwen3 ASR 1.7B,qwen,1009237,0,0,0,,,,,,rankings_day
+2026-12-05,minimax/hailuo-3-max-20260901,minimax/hailuo-3-max,MiniMax: H3 Max,minimax,2921,0,0,0,,,,,,rankings_day
+2026-12-05,nvidia/nemotron-3.5-transcribe-20261028,nvidia/nemotron-3.5-transcribe,NVIDIA: Nemotron 3.5 Transcribe,nvidia,352234,0,0,0,,,,,,rankings_day
+2026-12-05,assemblyai/universal-3-5-pro-20260914,assemblyai/universal-3-5-pro,AssemblyAI: Universal-3.5 Pro,assemblyai,100701,0,0,0,,,,,,rankings_day
+2026-12-05,qwen/qwen3-asr-0.6b-20260813,qwen/qwen3-asr-0.6b,Qwen: Qwen3 ASR 0.6B,qwen,127114,0,0,0,,,,,,rankings_day
+2026-12-05,elevenlabs/scribe-v2-medical-20260929,elevenlabs/scribe-v2-medical,ElevenLabs: Scribe v2 Medical,elevenlabs,111621,0,0,0,,,,,,rankings_day
+2026-12-05,moondream/parakeet-ultra-20261102,moondream/parakeet-ultra,Moondream: Parakeet Ultra,moondream,30494,0,0,0,,,,,,rankings_day
+2026-12-05,runway/gen-4.5-20260729,runway/gen-4.5,Runway: Gen-4.5,runway,586,0,0,0,,,,,,rankings_day
+2026-12-05,nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813,nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b,NVIDIA: Nemotron 3.5 ASR Streaming Multilingual 0.6B,nvidia,64313,0,0,0,,,,,,rankings_day
+2026-12-05,x-ai/grok-stt-2.0-20260918,x-ai/grok-stt-2.0,SpaceXSI: Grok STT 2.0,x-ai,1068474,0,0,0,,,,,,rankings_day
+2026-12-05,black-forest-labs/flux-video-upscale-20260819,black-forest-labs/flux-video-upscale,Black Forest Labs: FLUX Video Upscale,black-forest-labs,1903,0,0,0,,,,,,rankings_day
+2026-12-05,fish-audio/transcribe-2-pro-20261202,fish-audio/transcribe-2-pro,Fish Audio: Transcribe 2 Pro (free),fish-audio,33538,0,0,0,,,,,,rankings_day
+2026-12-05,microsoft/azure-llm-speech-20261202,microsoft/azure-llm-speech,Microsoft: Azure LLM Speech,microsoft,4781745,0,0,0,,,,,,rankings_day
+2026-12-05,alibaba/wan-3.0-20260824,alibaba/wan-3.0,Alibaba: Wan 3.0,alibaba,69144,0,0,0,,,,,,rankings_day
+2026-12-05,black-forest-labs/flux-video-edit-20260910,black-forest-labs/flux-video-edit,Black Forest Labs: FLUX Video Edit,black-forest-labs,4337,0,0,0,,,,,,rankings_day
+2026-12-05,x-ai/grok-imagine-video-1.5-lite-20261001,x-ai/grok-imagine-video-1.5-lite,SpaceXSI: Grok Imagine Video 1.5 Lite,x-ai,36629,0,0,0,,,,,,rankings_day
+2026-12-05,bytedance/seedance-2.0-mini-20260811,bytedance/seedance-2.0-mini,ByteDance: Seedance 2.0 Mini,bytedance,24420,0,0,0,,,,,,rankings_day
+2026-12-05,google/chirp-3,google/chirp-3,Google: Chirp 3,google,196137,0,0,0,,,,,,rankings_day
+2026-12-05,openai/gpt-transcribe-20260805,openai/gpt-transcribe,OpenAI: GPT Transcribe,openai,1782329,0,0,0,,,,,,rankings_day
+2026-12-05,runway/aleph-2-20260729,runway/aleph-2,Runway: Aleph 2.0,runway,704,0,0,0,,,,,,rankings_day
+2026-12-05,tbc/mischief-1-20261023,tbc/mischief-1,TBC: mischief 1,tbc,6899,0,0,0,,,,,,rankings_day
+2026-12-05,microsoft/mai-transcribe-2-20260903,microsoft/mai-transcribe-2,Microsoft AI: MAI-Transcribe 2,microsoft,9894873,0,0,0,,,,,,rankings_day
+2026-12-05,openai/whisper-large-v3,openai/whisper-large-v3,OpenAI: Whisper Large V3,openai,11107195,0,0,0,,,,,,rankings_day
+2026-12-05,bytedance/seedance-2.0-20260414,bytedance/seedance-2.0,ByteDance: Seedance 2.0,bytedance,14010,0,0,0,,,,,,rankings_day
+2026-12-05,mistralai/voxtral-small-24b-2507-stt-20260813,mistralai/voxtral-small-24b-2507-stt,Mistral: Voxtral Small 24B 2507 STT,mistralai,31039,0,0,0,,,,,,rankings_day
+2026-12-05,assemblyai/universal-3-6-pro-20261014,assemblyai/universal-3-6-pro,AssemblyAI: Universal-3.6 Pro,assemblyai,339923,0,0,0,,,,,,rankings_day
+2026-12-05,elevenlabs/scribe-v2-20260929,elevenlabs/scribe-v2,ElevenLabs: Scribe v2,elevenlabs,2445375,0,0,0,,,,,,rankings_day
+2026-12-05,openai/whisper-large-v3-turbo,openai/whisper-large-v3-turbo,OpenAI: Whisper Large V3 Turbo,openai,15770047,0,0,0,,,,,,rankings_day
+2026-12-05,amazon/rerank-v1-20261203,amazon/rerank-v1,Amazon: Rerank 1.0,amazon,7978,0,0,0,,,,,,rankings_day
+2026-12-05,heygen/avatar-iv-20260625,heygen/avatar-iv,HeyGen: Avatar IV,heygen,7514,0,0,0,,,,,,rankings_day
+2026-12-05,bytedance/seedance-2.5-20260807,bytedance/seedance-2.5,ByteDance: Seedance 2.5,bytedance,36375,0,0,0,,,,,,rankings_day
+2026-12-05,heygen/heygen-avatar-6-turbo-20261117,heygen/heygen-avatar-6-turbo,HeyGen: Avatar 6 Turbo,heygen,7987,0,0,0,,,,,,rankings_day
+2026-12-05,google/veo-3.1-20260320,google/veo-3.1,Google: Veo 3.1,google,8553,0,0,0,,,,,,rankings_day
+2026-12-05,microsoft/mai-transcribe-1.5,microsoft/mai-transcribe-1.5,Microsoft AI: MAI-Transcribe 1.5,microsoft,13899,0,0,0,,,,,,rankings_day
+2026-12-05,cohere/rerank-4-pro,cohere/rerank-4-pro,Cohere: Rerank 4 Pro,cohere,598799,0,0,0,,,,,,rankings_day
+2026-12-05,deepgram/nova-3-20260714,deepgram/nova-3,Deepgram: Nova-3,deepgram,450655,0,0,0,,,,,,rankings_day
+2026-12-05,mistralai/voxtral-mini-3b-2507-20260813,mistralai/voxtral-mini-3b-2507,Mistral: Voxtral Mini 3B 2507,mistralai,30266,0,0,0,,,,,,rankings_day
+2026-12-05,nvidia/parakeet-tdt-0.6b-v3,nvidia/parakeet-tdt-0.6b-v3,NVIDIA: Parakeet TDT 0.6B v3,nvidia,583778,0,0,0,,,,,,rankings_day
