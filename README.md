@@ -6,7 +6,9 @@ For students of Harvard CSCI E-96 Data Mining for Business.
 
 ## Syllabus
 
-The Spring 2027 syllabus will be linked here once Harvard Extension publishes it. The official syllabus always has the most up to date topics, dates and grading details.
+**Spring 2027:** a tentative copy is in this repo: [Spring-2027-Syllabus.md](Spring-2027-Syllabus.md). The official syllabus will be linked here once Harvard Extension publishes it, and it always has the most up to date topics, dates and grading details.
+
+Class meets Mondays, 8:10pm to 10:10pm ET, Jan 25 to May 10, 2027 (CRN 26599). Each class is live on Zoom and recorded in Canvas.
 
 Earlier offerings, for reference only:
 
@@ -43,6 +45,7 @@ Case data is for your individual work in this course and is not to be redistribu
 * **R and RStudio** for all data mining work.
 * **GitHub** to get the course materials and keep your own work organized.
 * **Generative AI tools**, including Gemini, Google AI Studio and NotebookLM, which we will use for prompting, coding help and working with documents. The first LLM session covers how to use them well.
+* **Course labs**: browser based genAI apps for optional practice (not for credit). Access information is shared in Canvas.
 
 ## Working with R
 If you are new to R, please take an online course to get familiar with it prior to the first session. We will still cover R basics, but students have been aided by spending a few hours taking a free online course at [YouTube](https://www.youtube.com/watch?v=eR-XRSKsuR4) or [DataCamp](https://www.datacamp.com). The code below should be run in the console to install the packages needed for the semester.
@@ -76,23 +79,25 @@ pacman::p_load(ggplot2, ggthemes, ggdark, rbokeh, maps,
 
 ## Class Schedule
 
-This is tentative and subject to change to maximize learning. The course syllabus has the exact dates and the most up to date topics. Holiday weeks (Presidents' Day and Spring Break) have no class.
+This is tentative and subject to change to maximize learning. The course syllabus has the most up to date topics. Classes meet Mondays, 8:10pm to 10:10pm ET.
 
 ### Spring 2027
 
-| Session | Topic |
-|---------|-------|
-| 1  | Intro to R, RStudio and git |
-| 2  | Intro to Data Mining |
-| 3  | LLM basics and prompting |
-| 4  | More R practice and EDA |
-| 5  | Data mining workflows |
-| 6  | Regression and logistic regression |
-| 7  | Decision trees and random forests |
-| 8  | Time series data |
-| 9  | Equities |
-| 10 | Predicting risk and non-traditional investing |
-| 11 | Text analysis and NLP |
-| 12 | Text analysis and NLP, continued |
-| 13 | APIs, novel and advanced LLM workflows |
-| 14 | Responsible AI and technology ethics |
+| Session | Date | Topic |
+|---------|------|-------|
+| 1  | Mon, Jan 25 | Intro to R, RStudio and git |
+| 2  | Mon, Feb 1  | Intro to Data Mining |
+| 3  | Mon, Feb 8  | LLM basics and prompting |
+|    | Mon, Feb 15 | No class, Presidents' Day |
+| 4  | Mon, Feb 22 | More R practice and EDA |
+| 5  | Mon, Mar 1  | Data mining workflows |
+| 6  | Mon, Mar 8  | Regression and logistic regression (pre-recorded, no live class; watch in Canvas) |
+|    | Mon, Mar 15 | No class, Spring Break |
+| 7  | Mon, Mar 22 | Decision trees and random forests |
+| 8  | Mon, Mar 29 | Time series data |
+| 9  | Mon, Apr 5  | Equities |
+| 10 | Mon, Apr 12 | Predicting risk and non-traditional investing |
+| 11 | Mon, Apr 19 | Text analysis and NLP |
+| 12 | Mon, Apr 26 | Text analysis and NLP, continued |
+| 13 | Mon, May 3  | APIs, novel and advanced LLM workflows |
+| 14 | Mon, May 10 | Responsible AI and technology ethics (last class) |
