@@ -20,6 +20,7 @@ All deadlines are 11:59pm ET unless noted. Source: Harvard Extension academic ca
 * No class: Mon, Feb 15, 2027 (Presidents' Day)
 * Pre-recorded session, no live class: Mon, Mar 8, 2027 (Session 6, recording in Canvas)
 * No class: Mon, Mar 15, 2027 (Spring Break, Mar 15 to 21)
+* Regression Q&A: first 10 minutes of class on Mon, Mar 22, 2027, covering the pre-recorded Session 6
 * Last day to withdraw (WD grade, no refund): Fri, Apr 16, 2027
 * Last class: Mon, May 10, 2027
 * Term ends: Sat, May 15, 2027
@@ -34,7 +35,7 @@ Generative AI is used throughout the semester, both as a tool for data mining wo
 This course uses R throughout the semester, so students should be comfortable with the basics of R before the first class. Please review the preparatory videos linked in this repository's README.
 
 ## Instructor
-Ted Kwartler, MBA. Managing Director, Advanced AI and Responsible AI, Accenture. Contact details and office hours are in Canvas.
+Ted Kwartler, MBA. Managing Director, Advanced AI and Responsible AI, Accenture. Office hours: as requested. Contact details are in Canvas.
 
 ## Course Goals and Learning Outcomes
 * Think systematically about how data is used to make business decisions, using ideas from statistics, economics, and computer technology, and business related case studies.
@@ -47,29 +48,28 @@ Ted Kwartler, MBA. Managing Director, Advanced AI and Responsible AI, Accenture.
 * Describe how agents, long running tasks and groups of agents change what can be automated, and where the limits are.
 
 ## Mode of Attendance and Participation
-This is a flexible attendance course. Each class is held live on Zoom on Monday nights so students can attend remotely, and every session is recorded and posted in Canvas for students who watch later. Students may attend live, watch the recording, or mix the two during the term. Asynchronous students should watch each recording and complete assignments before the next class. One session (Mon, Mar 8) is pre-recorded with no live meeting; all students watch it in Canvas.
+This is a flexible attendance course. Each class is held live on Zoom on Monday nights so students can attend remotely, and every session is recorded and posted in Canvas for students who watch later. Students may attend live, watch the recording, or mix the two during the term. Asynchronous students should watch each recording and complete assignments before the next class. One session (Mon, Mar 8) is pre-recorded with no live meeting; all students watch it in Canvas. The first 10 minutes of the next class (Mon, Mar 22) are a live Q&A on that material.
 
 Live attendees should have a working camera and microphone, join on time with the most current Zoom client, and participate from a safe, appropriate environment (not while traveling or in a car, and not by phone or web browser).
 
 ## Course Tools
 * R and RStudio for all data mining work.
 * GitHub for course materials.
-* Generative AI tools, including Gemini, Google AI Studio and NotebookLM, plus browser based course labs. Information on accessing the labs is shared in Canvas.
+* Generative AI tools, including Gemini, Google AI Studio and NotebookLM, plus browser based homework websites (labs). Information on accessing them is shared in Canvas.
 
 ## Assignments and Grading
 All work in this course is individual.
 
 Assignments are accepted up to 12 hours late. Work submitted after the deadline but within 12 additional hours is penalized 10% of the total weight of the assignment. After 12 hours no late submissions are accepted under any circumstances. Submissions must go through the University approved portal.
 
-### Grading (tentative, see the official syllabus for final weights)
-Graduate: Skills Assessment 0% (optional), Case I 20% (Retail Transactions EDA), Prompt Design Assignment 5%, Case II 25% (Banking Customer Propensity), Case III 50% (Marketing Campaign Studio capstone), extra credit 1%.
-Undergraduate: see the official syllabus.
+### Grading
+Graded work includes three cases (Case III is the Marketing Campaign Studio capstone), the Prompt Design Assignment, and the genAI homework websites, each worth a small percentage. Weights are being finalized and will be in the official syllabus.
 
 ### Case work product and expectations
 Each case has a description and instructions in this repository. Artifacts: a recorded slide presentation of at most about 10 minutes (no AI avatar, it must be your own voice), the slides and R scripts, a prediction file when the case requires it, and a written business report of 2 to 5 pages (double spaced, 12 point font) with external sources. Evaluation criteria: organization, delivery, code documentation, written supplement, and the data mining and modeling process (CRISP-DM, SEMMA or similar).
 
-### Labs
-The genAI labs are optional practice and are not for credit. Each lab can export a file with your artifacts, conversation log and a reflection. You may use these exports as supporting evidence in your case work.
+### GenAI homework websites
+Most sessions have a homework website where you work with large language models in the browser. Each one exports a file with your artifacts, conversation log and a reflection, and you submit that file in Canvas as homework. Each is worth a small percentage of the grade. Grading focuses on your own decisions and reasoning, not on how much was generated.
 
 ## Course Materials
 Machine Learning for Business Analytics, 2nd edition (R), Shmueli, Bruce, Gedeck, Yahav and Patel, Wiley, 2023, ISBN 9781119835172. Optional.
@@ -87,9 +87,9 @@ Do not copy code produced as coursework by other students, current or previous. 
 Do not share the lab access information provided in Canvas. If you enter your own API key, use a key with a small credit limit, use a private window on shared computers, and delete the key after the course. Do not paste confidential or personal data into any lab.
 
 ## Class Meeting Schedule (Mondays, 8:10pm to 10:10pm ET)
-Lessons may be adjusted to fit the cohort's pace. Labs are optional practice and the lineup can change.
+Lessons may be adjusted to fit the cohort's pace. The homework website lineup can change.
 
-| Session | Date | Topic | Optional lab |
+| Session | Date | Topic | Homework website |
 |---------|------|-------|--------------|
 | 1 | Mon, Jan 25 | Introduction to R, RStudio and git | |
 | 2 | Mon, Feb 1 | Introduction to Data Mining | |
@@ -99,7 +99,7 @@ Lessons may be adjusted to fit the cohort's pace. Labs are optional practice and
 | 5 | Mon, Mar 1 | Data mining workflows | Data Doctor |
 | 6 | Mon, Mar 8 | Regression and logistic regression (pre-recorded, no live class; watch in Canvas) | Insight Fact Check |
 | | Mon, Mar 15 | No class, Spring Break | |
-| 7 | Mon, Mar 22 | Decision trees and random forests | Code Review Bot |
+| 7 | Mon, Mar 22 | 10 minute regression Q&A, then decision trees and random forests | Code Review Bot |
 | 8 | Mon, Mar 29 | Time series data | |
 | 9 | Mon, Apr 5 | Equities | Market Signal Interpreter |
 | 10 | Mon, Apr 12 | Predicting risk and non traditional investing | Bias Probe |
@@ -108,3 +108,12 @@ Lessons may be adjusted to fit the cohort's pace. Labs are optional practice and
 | 13 | Mon, May 3 | APIs, novel and advanced LLM workflows | Agentic SWOT, Eval Harness |
 | 14 | Mon, May 10 | Responsible AI and technology ethics (last class) | Prompt Injection Lab |
 | Final | TBD | Capstone due | Marketing Campaign Studio |
+
+### Supplementary videos for Session 6 (regression)
+Watch these alongside the pre-recorded lecture:
+* Introduction to R: Linear Regression (DataDaft, about 35 minutes): https://www.youtube.com/watch?v=NTGw6AIM8H4
+* Introduction to R: Logistic Regression (DataDaft, about 18 minutes): https://www.youtube.com/watch?v=rSCCic0X0UE
+* Optional, for intuition: the StatQuest with Josh Starmer videos "Linear Regression in R" and "Logistic Regression in R, Clearly Explained" on YouTube.
+
+### Optional reading
+AI Industry Dynamics (the AI stack, compute and industry concentration) is not on this term's schedule. The slides are in `Lessons/dropped_for_time/M_AI_Industry/`.

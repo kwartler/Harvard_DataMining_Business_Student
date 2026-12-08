@@ -23,6 +23,7 @@ Earlier offerings, for reference only:
 | `Lessons/` | One folder per class session (A through N). Each has slides, R scripts, data, and usually a `challenge!` folder. |
 | `HW/` | Homework starter files. |
 | `Cases/` | Case studies (Word documents) and their data. |
+| `Lessons/dropped_for_time/` | Good lessons that don't fit the 14 week schedule, kept as optional reading (for example AI Industry Dynamics). |
 | `EthicsArticles/` | Readings for the responsible AI and technology ethics sessions. |
 | `BookDataSets/` | Datasets that go with the course textbook. |
 
@@ -45,7 +46,7 @@ Case data is for your individual work in this course and is not to be redistribu
 * **R and RStudio** for all data mining work.
 * **GitHub** to get the course materials and keep your own work organized.
 * **Generative AI tools**, including Gemini, Google AI Studio and NotebookLM, which we will use for prompting, coding help and working with documents. The first LLM session covers how to use them well.
-* **Course labs**: browser based genAI apps for optional practice (not for credit). Access information is shared in Canvas.
+* **GenAI homework websites**: browser based apps where you work with LLMs and export your work to submit as homework. Access information is shared in Canvas.
 
 ## Working with R
 If you are new to R, please take an online course to get familiar with it prior to the first session. We will still cover R basics, but students have been aided by spending a few hours taking a free online course at [YouTube](https://www.youtube.com/watch?v=eR-XRSKsuR4) or [DataCamp](https://www.datacamp.com). The code below should be run in the console to install the packages needed for the semester.
@@ -93,7 +94,7 @@ This is tentative and subject to change to maximize learning. The course syllabu
 | 5  | Mon, Mar 1  | Data mining workflows |
 | 6  | Mon, Mar 8  | Regression and logistic regression (pre-recorded, no live class; watch in Canvas) |
 |    | Mon, Mar 15 | No class, Spring Break |
-| 7  | Mon, Mar 22 | Decision trees and random forests |
+| 7  | Mon, Mar 22 | 10 minute regression Q&A, then decision trees and random forests |
 | 8  | Mon, Mar 29 | Time series data |
 | 9  | Mon, Apr 5  | Equities |
 | 10 | Mon, Apr 12 | Predicting risk and non-traditional investing |
