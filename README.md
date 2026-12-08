@@ -6,7 +6,7 @@ For students of Harvard CSCI E-96 Data Mining for Business.
 
 ## Syllabus
 
-**Spring 2027:** [Spring-2027-Syllabus.md](Spring-2027-Syllabus.md) (pending approval). It has been submitted to Harvard Extension's Simple Syllabus and is awaiting administration approval. The official link will be added here once it is approved.
+**Spring 2027:** [official syllabus on Simple Syllabus](https://harvard.simplesyllabus.com/doc/w3ftrd16v/Spring-Term-2027-Full-Term-CSCI-E-96-1-Data-Mining-for-Business?mode=view) (pending administration approval). A copy is also in this repo: [Spring-2027-Syllabus.md](Spring-2027-Syllabus.md).
 
 Class meets Mondays, 8:10pm to 10:10pm ET, Jan 25 to May 10, 2027 (CRN 26599). Each class is live on Zoom and recorded in Canvas.
 
