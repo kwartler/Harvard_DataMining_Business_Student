@@ -61,13 +61,40 @@ All work in this course is individual.
 Assignments are accepted up to 12 hours late. Work submitted after the deadline but within 12 additional hours is penalized 10% of the total weight of the assignment. After 12 hours no late submissions are accepted under any circumstances. Submissions must go through the University approved portal.
 
 ### Grading
-Graded work includes three cases (Case III is the Marketing Campaign Studio capstone), the Prompt Design Assignment, and the genAI homework websites, each worth a small percentage. Weights are being finalized and will be in the official syllabus.
+| Item | Graduate | Undergraduate |
+|------|----------|---------------|
+| Skills Assessment (optional) | 0% | 0% |
+| Homework websites (11 graded sites, listed below) | 35% | 35% |
+| Case I: Retail Transactions EDA | 20% | 30% |
+| Case II: Banking Customer Propensity | 15% | 35% |
+| Case III: Marketing Campaign Studio capstone | 30% | not required |
+| Total | 100% | 100% |
+| Extra credit | 1% (Homework II visualization) | 1% (Homework I) |
+
+Undergraduates may also complete Homework II and Homework III for practice, with no credit.
+
+Homework website weights (same for graduate and undergraduate students):
+| Session | Website | Weight |
+|---------|---------|--------|
+| 3 | Prompt Design Assignment (hagll.com) | 3% |
+| 3 | AI Model Comparison | 3% |
+| 5 | Data Doctor | 4% |
+| 6 | Insight Fact Check | 3% |
+| 7 | Code Review Bot | 4% |
+| 9 | Market Signal Interpreter | 3% |
+| 10 | Bias Probe | 3% |
+| 11 | LLM Labeler | 3% |
+| 12 | Embedding Explorer | 3% |
+| 12 | Brand GEO Lab | 3% |
+| 13 | Agentic SWOT | 3% |
+| 13 | Eval Harness | optional, no credit |
+| 14 | Prompt Injection Lab | optional, no credit |
 
 ### Case work product and expectations
 Each case has a description and instructions in this repository. Artifacts: a recorded slide presentation of at most about 10 minutes (no AI avatar, it must be your own voice), the slides and R scripts, a prediction file when the case requires it, and a written business report of 2 to 5 pages (double spaced, 12 point font) with external sources. Evaluation criteria: organization, delivery, code documentation, written supplement, and the data mining and modeling process (CRISP-DM, SEMMA or similar).
 
 ### GenAI homework websites
-Most sessions have a homework website where you work with large language models in the browser. Each one exports a file with your artifacts, conversation log and a reflection, and you submit that file in Canvas as homework. Each is worth a small percentage of the grade. Grading focuses on your own decisions and reasoning, not on how much was generated.
+Most sessions have a homework website where you work with large language models in the browser. Each one exports a file with your artifacts, conversation log and a reflection, and you submit that file in Canvas as homework. Graded sites are weighted as shown above. Grading focuses on your own decisions and reasoning, not on how much was generated. Submit the exported file exactly as the website produced it. Editing an export, or submitting another student's, is a violation of the Academic Integrity Policy.
 
 ## Course Materials
 Machine Learning for Business Analytics, 2nd edition (R), Shmueli, Bruce, Gedeck, Yahav and Patel, Wiley, 2023, ISBN 9781119835172. Optional.
@@ -103,9 +130,9 @@ Lessons may be adjusted to fit the cohort's pace. The homework website lineup ca
 | 10 | Mon, Apr 12 | Predicting risk and non traditional investing | Bias Probe |
 | 11 | Mon, Apr 19 | Text analysis and NLP | LLM Labeler |
 | 12 | Mon, Apr 26 | Text analysis and NLP, continued | Embedding Explorer, Brand GEO Lab |
-| 13 | Mon, May 3 | APIs, novel and advanced LLM workflows | Agentic SWOT, Eval Harness |
-| 14 | Mon, May 10 | Responsible AI and technology ethics (last class) | Prompt Injection Lab |
-| Final | TBD | Capstone due | Marketing Campaign Studio |
+| 13 | Mon, May 3 | APIs, novel and advanced LLM workflows | Agentic SWOT; Eval Harness (optional) |
+| 14 | Mon, May 10 | Responsible AI and technology ethics (last class) | Prompt Injection Lab (optional) |
+| Final | TBD | Capstone due (graduate students) | Marketing Campaign Studio |
 
 ### Supplementary videos for Session 6 (regression)
 Watch these alongside the pre-recorded lecture:
