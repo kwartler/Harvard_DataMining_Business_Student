@@ -1,3 +1,6 @@
+> **Moved (2026-12-07).** The OpenRouter tokenomics collection now lives in its own repo: https://github.com/kwartler/openrouter-tokenomics . New data is collected there only. The copy of the data in this folder is frozen as of 2026-12-07 and is no longer updated. For current data, read the raw files from the new repo, for example:
+> `read.csv("https://raw.githubusercontent.com/kwartler/openrouter-tokenomics/main/tokenomics_data/model_tokens.csv")`
+
 # Hourly day-view snapshot collector
 
 This addition does not change `fetch_tokens.py`, `fetch_daily_top50.py`, `model_tokens.csv`, `daily_top50.csv`, the registry, or any existing workflow.
