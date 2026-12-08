@@ -1,3 +1,6 @@
+> **Moved (2026-12-07).** The OpenRouter tokenomics collection now lives in its own repo: https://github.com/kwartler/openrouter-tokenomics . New data is collected there only. The copy of the data in this folder is frozen as of 2026-12-07 and is no longer updated. For current data, read the raw files from the new repo, for example:
+> `read.csv("https://raw.githubusercontent.com/kwartler/openrouter-tokenomics/main/tokenomics_data/model_tokens.csv")`
+
 # Separate actual-daily top 50 collection
 
 > **Archived 2026-11-27.** Around 2026-11-23 OpenRouter's day view stopped returning previous-day rows (it now serves trailing-24h totals labeled with the current UTC day and ignores a date parameter), so this job's mixed-windows guard fails every run. The workflow is kept with its schedule disabled as a canary. The daily top-50 series continues in `daily_top50_rolling24h.csv`; see `DAILY_TOP50_ROLLING_README.md`. The text below describes the original job as installed.
