@@ -74,27 +74,51 @@ Assignments are accepted up to 12 hours late. Work submitted after the deadline 
 Undergraduates may also complete Homework II and Homework III for practice, with no credit.
 
 Homework website weights (same for graduate and undergraduate students):
-| Session | Website | Weight |
-|---------|---------|--------|
-| 3 | Prompt Design Assignment (hagll.com) | 3% |
-| 3 | AI Model Comparison | 3% |
-| 5 | Data Doctor | 4% |
-| 6 | Insight Fact Check | 3% |
-| 7 | Code Review Bot | 4% |
-| 9 | Market Signal Interpreter | 3% |
-| 10 | Bias Probe | 3% |
-| 11 | LLM Labeler | 3% |
-| 12 | Embedding Explorer | 3% |
-| 12 | Brand GEO Lab | 3% |
-| 13 | Agentic SWOT | 3% |
-| 13 | Eval Harness | optional, no credit |
-| 14 | Prompt Injection Lab | optional, no credit |
+| Session | Website | Weight | Due (11:59pm ET) |
+|---------|---------|--------|------------------|
+| 3 | Prompt Design Assignment (hagll.com) | 3% | Sun, Feb 21 |
+| 3 | AI Model Comparison | 3% | Sun, Feb 21 |
+| 5 | Data Doctor | 4% | Sun, Mar 7 |
+| 6 | Insight Fact Check | 3% | Sun, Mar 21 |
+| 7 | Code Review Bot | 4% | Sun, Mar 28 |
+| 9 | Market Signal Interpreter | 3% | Sun, Apr 11 |
+| 10 | Bias Probe | 3% | Sun, Apr 18 |
+| 11 | LLM Labeler | 3% | Sun, Apr 25 |
+| 12 | Embedding Explorer | 3% | Sun, May 2 |
+| 12 | Brand GEO Lab | 3% | Sun, May 9 |
+| 13 | Agentic SWOT | 3% | Tue, May 11 |
+| 13 | Eval Harness | optional, no credit | open until Sat, May 15 |
+| 14 | Prompt Injection Lab | optional, no credit | open until Sat, May 15 |
+
+### Assignment deadlines
+All deadlines are 11:59pm ET and follow the late policy above. Cases are due on Wednesdays, one week after the last class that covers their material. Website homework is due the Sunday before the next class, with extra time over the Presidents' Day and Spring Break weeks.
+
+| Due | Assignment | Who |
+|-----|------------|-----|
+| Sun, Jan 24 | Skills Assessment (optional) | All |
+| Sun, Feb 21 | Prompt Design Assignment (hagll.com) and AI Model Comparison | All |
+| Sun, Feb 21 | Homework I (extra credit) | Undergraduate |
+| Wed, Mar 3 | Case I: Retail Transactions EDA | All |
+| Sun, Mar 7 | Data Doctor | All |
+| Sun, Mar 7 | Homework II visualization (extra credit) | Graduate |
+| Sun, Mar 21 | Insight Fact Check | All |
+| Sun, Mar 28 | Code Review Bot | All |
+| Wed, Mar 31 | Case II: Banking Customer Propensity | All |
+| Thu, Apr 1 | Capstone instructions released | Graduate |
+| Sun, Apr 11 | Market Signal Interpreter | All |
+| Sun, Apr 18 | Bias Probe | All |
+| Sun, Apr 25 | LLM Labeler | All |
+| Sun, May 2 | Embedding Explorer | All |
+| Sun, May 9 | Brand GEO Lab | All |
+| Tue, May 11 | Agentic SWOT | All |
+| Wed, May 12 | Case III: Marketing Campaign Studio capstone | Graduate |
+| Sat, May 15 | Last day for optional Eval Harness and Prompt Injection Lab | All |
 
 ### Case work product and expectations
 Each case has a description and instructions in this repository. Artifacts: a recorded slide presentation of at most about 10 minutes (no AI avatar, it must be your own voice), the slides and R scripts, a prediction file when the case requires it, and a written business report of 2 to 5 pages (double spaced, 12 point font) with external sources. Evaluation criteria: organization, delivery, code documentation, written supplement, and the data mining and modeling process (CRISP-DM, SEMMA or similar).
 
 ### GenAI homework websites
-Most sessions have a homework website where you work with large language models in the browser. Each one exports a file with your artifacts, conversation log and a reflection, and you submit that file in Canvas as homework. Graded sites are weighted as shown above. Grading focuses on your own decisions and reasoning, not on how much was generated. Submit the exported file exactly as the website produced it. Editing an export, or submitting another student's, is a violation of the Academic Integrity Policy.
+Most sessions have a homework website where you work with large language models in the browser. Access is released in the session where the website is introduced. Each website exports a file with your artifacts, conversation log and a reflection, and you submit that file in Canvas as homework. Agentic SWOT also exports an HTML report, and you submit both files. For the Prompt Design Assignment on hagll.com, submit the URL of your session (it includes a unique ID); instructions are given in class. Graded sites are weighted as shown above. Grading focuses on your own decisions and reasoning, not on how much was generated. Submit the exported file exactly as the website produced it. Editing an export, or submitting another student's, is a violation of the Academic Integrity Policy.
 
 ## Course Materials
 Machine Learning for Business Analytics, 2nd edition (R), Shmueli, Bruce, Gedeck, Yahav and Patel, Wiley, 2023, ISBN 9781119835172. Optional.
@@ -130,9 +154,9 @@ Lessons may be adjusted to fit the cohort's pace. The homework website lineup ca
 | 10 | Mon, Apr 12 | Predicting risk and non traditional investing | Bias Probe |
 | 11 | Mon, Apr 19 | Text analysis and NLP | LLM Labeler |
 | 12 | Mon, Apr 26 | Text analysis and NLP, continued | Embedding Explorer, Brand GEO Lab |
-| 13 | Mon, May 3 | APIs, novel and advanced LLM workflows | Agentic SWOT; Eval Harness (optional) |
+| 13 | Mon, May 3 | APIs, novel and advanced LLM workflows | Agentic SWOT (due May 11); Eval Harness (optional) |
 | 14 | Mon, May 10 | Responsible AI and technology ethics (last class) | Prompt Injection Lab (optional) |
-| Final | TBD | Capstone due (graduate students) | Marketing Campaign Studio |
+| Final | Wed, May 12 | Capstone due (graduate students) | Marketing Campaign Studio |
 
 ### Supplementary videos for Session 6 (regression)
 Watch these alongside the pre-recorded lecture:

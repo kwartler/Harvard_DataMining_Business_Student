@@ -80,7 +80,7 @@ pacman::p_load(ggplot2, ggthemes, ggdark, rbokeh, maps,
 
 ## Class Schedule
 
-This is tentative and subject to change to maximize learning. The course syllabus has the most up to date topics. Classes meet Mondays, 8:10pm to 10:10pm ET.
+This is tentative and subject to change to maximize learning. The course syllabus has the most up to date topics. Classes meet Mondays, 8:10pm to 10:10pm ET. Assignment due dates are in [Spring-2027-Syllabus.md](Spring-2027-Syllabus.md#assignment-deadlines).
 
 ### Spring 2027
 
