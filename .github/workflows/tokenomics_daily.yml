@@ -1,8 +1,9 @@
 name: Tokenomics Daily Collection
 
 on:
-  schedule:
-    - cron: '0 8 * * *'
+  # schedule disabled 2026-12-07: collection moved to kwartler/openrouter-tokenomics
+  # schedule:
+  #   - cron: '0 8 * * *'
   workflow_dispatch:
 
 permissions:
