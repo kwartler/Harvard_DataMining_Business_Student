@@ -1,7 +1,7 @@
 <!-- AI assisted with Claude -->
 # CSCI E-96 Data Mining for Business: Spring 2027 Syllabus
 
-**Status: pending approval.** This syllabus has been submitted to Harvard Extension's Simple Syllabus and is awaiting administration approval. The official version is here: [Simple Syllabus](https://harvard.simplesyllabus.com/doc/w3ftrd16v/Spring-Term-2027-Full-Term-CSCI-E-96-1-Data-Mining-for-Business?mode=view). Once approved, it is the final word on dates, policies and grading.
+**Status: pending approval.** This syllabus has been submitted to Harvard Extension's Simple Syllabus and is awaiting administration approval. The official version will be viewable once approved (expected by Dec 10, 2026): [Simple Syllabus](https://harvard.simplesyllabus.com/doc/w3ftrd16v/Spring-Term-2027-Full-Term-CSCI-E-96-1-Data-Mining-for-Business?mode=view). Once approved, it is the final word on dates, policies and grading.
 
 ## Course Information
 * CRN: 26599, Section 1
